@@ -1,0 +1,27 @@
+base_model:
+  model_id: "Qwen/Qwen2.5-1.5B-Instruct"
+  fallback_model_id: "Qwen/Qwen2.5-0.5B-Instruct"
+  max_parameters_billions: 1.5
+  torch_dtype: "float16"
+  trust_remote_code: false
+
+quantization:
+  load_in_4bit: true
+  bnb_4bit_quant_type: "nf4"
+  bnb_4bit_compute_dtype: "float16"
+  bnb_4bit_use_double_quant: true
+
+adapters:
+  abbreviation_adapter_dir: "models/qwen2.5-1.5b-abbr-qlora"
+  simplification_adapter_dir: "models/qwen2.5-1.5b-simplify-qlora"
+
+baselines:
+  large_model_id: "Qwen/Qwen2.5-7B-Instruct"
+  max_new_tokens_abbr: 20
+  max_new_tokens_simplify: 140
+
+inference:
+  max_vram_limit_gb: 8.0
+  temperature: 0.1
+  do_sample: false
+  confidence_threshold: 0.70

@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.env
+venv/
+env/
+
+# Hugging Face / Models / Cache
+models/
+checkpoints/
+adapters/
+outputs/
+offload/
+*.safetensors
+*.bin
+*.pt
+*.gguf
+
+# Large Raw Data (downloaded via scripts/prepare_data)
+data/raw/
+data/processed/
+data/synthetic/*.jsonl
+!data/test/
+!data/test/*.json
+
+# Logs and temporary artifacts
+logs/
+*.log
+.DS_Store
+Thumbs.db

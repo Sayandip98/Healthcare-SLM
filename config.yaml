@@ -1,0 +1,22 @@
+project:
+  name: "Healthcare SLM — On-Premise Clinical Documentation Assistant"
+  version: "1.0.0"
+  seed: 42
+  offline_mode: false
+
+paths:
+  data_raw: "data/raw"
+  data_processed: "data/processed"
+  data_synthetic: "data/synthetic"
+  data_test: "data/test"
+  indian_test_set: "data/test/indian_clinical_100.json"
+  models_dir: "models"
+  checkpoints_dir: "checkpoints"
+  reports_dir: "reports"
+  results_dir: "reports/results"
+  figures_dir: "reports/figures"
+
+configs:
+  model: "configs/model_config.yaml"
+  training: "configs/training_config.yaml"
+  evaluation: "configs/evaluation_config.yaml"

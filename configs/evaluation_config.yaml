@@ -1,0 +1,19 @@
+abbreviation_eval:
+  medal_test_samples: 200
+  indian_test_file: "data/test/indian_clinical_100.json"
+  fuzzy_threshold: 80
+
+simplification_eval:
+  test_samples: 50
+  target_reading_grade_min: 6.0
+  target_reading_grade_max: 9.0
+  confidence_threshold: 0.70
+
+efficiency_eval:
+  cpu_benchmark_prompts: 5
+  cpu_max_new_tokens: 40
+  gpu_benchmark_prompts: 10
+
+outputs:
+  results_dir: "reports/results"
+  figures_dir: "reports/figures"

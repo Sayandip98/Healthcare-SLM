@@ -1,0 +1,1933 @@
+{
+  "task1_table": [
+    {
+      "Model": "Baseline 3A: Rule/Regex",
+      "MeDAL_Exact_Match": 0.0,
+      "MeDAL_F1": 0.0111,
+      "Indian_100_Exact_Match": 1.0,
+      "Indian_100_F1": 1.0
+    },
+    {
+      "Model": "Baseline 3B: TF-IDF Retrieval",
+      "MeDAL_Exact_Match": 0.1833,
+      "MeDAL_F1": 0.2,
+      "Indian_100_Exact_Match": 0.83,
+      "Indian_100_F1": 0.83
+    },
+    {
+      "Model": "Baseline 1: Base 1.5B (Zero-Shot)",
+      "MeDAL_Exact_Match": 0.1833,
+      "MeDAL_F1": 0.301,
+      "Indian_100_Exact_Match": 0.49,
+      "Indian_100_F1": 0.6055
+    },
+    {
+      "Model": "Fine-Tuned QLoRA 1.5B (Ours)",
+      "MeDAL_Exact_Match": 0.2167,
+      "MeDAL_F1": 0.3245,
+      "Indian_100_Exact_Match": 0.58,
+      "Indian_100_F1": 0.6772
+    }
+  ],
+  "task2_table": [
+    {
+      "Model": "Baseline 3A: Rule/Regex",
+      "Language": "en",
+      "Hallucination_Rate": 0.0,
+      "Omission_Rate": 0.0,
+      "Factual_Consistency": 1.0,
+      "Number_Preservation": 1.0,
+      "Med_Preservation": 1.0,
+      "FK_Grade": 7.19
+    },
+    {
+      "Model": "Baseline 1: Base 1.5B (Zero-Shot)",
+      "Language": "en",
+      "Hallucination_Rate": 0.1333,
+      "Omission_Rate": 0.9333,
+      "Factual_Consistency": 0.8667,
+      "Number_Preservation": 0.2,
+      "Med_Preservation": 0.4,
+      "FK_Grade": 6.02
+    },
+    {
+      "Model": "Fine-Tuned QLoRA 1.5B (Ours)",
+      "Language": "en",
+      "Hallucination_Rate": 0.2,
+      "Omission_Rate": 0.7333,
+      "Factual_Consistency": 0.8,
+      "Number_Preservation": 0.6667,
+      "Med_Preservation": 0.4,
+      "FK_Grade": 5.61
+    },
+    {
+      "Model": "Baseline 1: Base 1.5B (Zero-Shot)",
+      "Language": "hi",
+      "Hallucination_Rate": 0.0,
+      "Omission_Rate": 1.0,
+      "Factual_Consistency": 1.0,
+      "Number_Preservation": 0.1333,
+      "Med_Preservation": 0.0,
+      "FK_Grade": null
+    },
+    {
+      "Model": "Fine-Tuned QLoRA 1.5B (Ours)",
+      "Language": "hi",
+      "Hallucination_Rate": 0.2,
+      "Omission_Rate": 1.0,
+      "Factual_Consistency": 0.8,
+      "Number_Preservation": 0.4,
+      "Med_Preservation": 0.0,
+      "FK_Grade": null
+    }
+  ],
+  "baseline2_7b_status": {
+    "evaluated": false,
+    "reason": "Local machine has 4.00 GB VRAM and 7.68 GB system RAM. Qwen2.5-7B-Instruct (4-bit ~4.8 GB weights + KV cache) exceeds 4 GB VRAM and risks OOM under 8 GB system RAM. Run with --force on Colab/Kaggle (>=12 GB GPU/RAM) to evaluate Baseline 2."
+  },
+  "fine_tuned_details": {
+    "medal_test": {
+      "num_items": 60,
+      "exact_match_accuracy": 0.2167,
+      "strict_exact_match_accuracy": 0.2167,
+      "mean_token_f1": 0.3245,
+      "per_category": {
+        "general": {
+          "total": 60,
+          "correct": 13,
+          "accuracy": 0.2167
+        }
+      },
+      "per_abbreviation": {
+        "ACL": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "ACP": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "AFC": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "AIH": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "AP": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "APB": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "BER": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "BV": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "CCS": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "CD": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "CHN": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "CIA": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "CPGs": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "CPPs": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "CRF-R": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "CS": {
+          "total": 2,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "CTC": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "DB": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "DM": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "DQ": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "DWI": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "EC": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "ECC": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "EF": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "EM": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "EPEC": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "EPI": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "ES": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "FHV": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "FRC": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "FT": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "Fc": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "GB": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "IC": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "JA": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "LF": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "LR": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "MBL": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "MC": {
+          "total": 2,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "MH": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "MN": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "NBS": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "NRC": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "ONH": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "PCA": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "PE": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "PG": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "PVH": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "Pr": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "SA": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "SE": {
+          "total": 2,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "SMR": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "SRT": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "TI": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "UAE": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "baPWV": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "fMRI": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        }
+      },
+      "top_confusions": [
+        {
+          "abbreviation": "PG",
+          "expected": "pyogenic granuloma",
+          "predicted": "peptic gastritis",
+          "count": 1
+        },
+        {
+          "abbreviation": "PE",
+          "expected": "phosphorylethanolamine",
+          "predicted": "pentoseenant",
+          "count": 1
+        },
+        {
+          "abbreviation": "SE",
+          "expected": "stress echocardiography",
+          "predicted": "stereometric equilibrium",
+          "count": 1
+        },
+        {
+          "abbreviation": "SMR",
+          "expected": "severe mental retardation",
+          "predicted": "slow oscillation in the medulla",
+          "count": 1
+        },
+        {
+          "abbreviation": "MBL",
+          "expected": "metallobetalactamase",
+          "predicted": "methylbridgedlactam",
+          "count": 1
+        },
+        {
+          "abbreviation": "EM",
+          "expected": "eye movement",
+          "predicted": "electromyography",
+          "count": 1
+        },
+        {
+          "abbreviation": "MC",
+          "expected": "magnocellular",
+          "predicted": "medulla oblongata",
+          "count": 1
+        },
+        {
+          "abbreviation": "Pr",
+          "expected": "prealbumin",
+          "predicted": "proline",
+          "count": 1
+        },
+        {
+          "abbreviation": "EF",
+          "expected": "enteral feeding",
+          "predicted": "enteric feeding",
+          "count": 1
+        },
+        {
+          "abbreviation": "CPPs",
+          "expected": "cellpenetrating peptides",
+          "predicted": "cationic phospholipids",
+          "count": 1
+        },
+        {
+          "abbreviation": "DM",
+          "expected": "patients with diabetes mellitus",
+          "predicted": "diabetes mellitus",
+          "count": 1
+        },
+        {
+          "abbreviation": "EPEC",
+          "expected": "enteropathogenic",
+          "predicted": "enteropathogenic enterocyte toxin",
+          "count": 1
+        },
+        {
+          "abbreviation": "CTC",
+          "expected": "computed tomographic colonography",
+          "predicted": "cervical cytology",
+          "count": 1
+        },
+        {
+          "abbreviation": "ONH",
+          "expected": "optic nerve hypoplasia",
+          "predicted": "optic neuritis",
+          "count": 1
+        },
+        {
+          "abbreviation": "CS",
+          "expected": "strain",
+          "predicted": "chronic spontaneous",
+          "count": 1
+        },
+        {
+          "abbreviation": "GB",
+          "expected": "gastric banding",
+          "predicted": "gastrobladder",
+          "count": 1
+        },
+        {
+          "abbreviation": "PVH",
+          "expected": "paraventricular",
+          "predicted": "parathyroid hormone",
+          "count": 1
+        },
+        {
+          "abbreviation": "CIA",
+          "expected": "common iliac artery",
+          "predicted": "coronary internal arteries",
+          "count": 1
+        },
+        {
+          "abbreviation": "AP",
+          "expected": "antiplasmin",
+          "predicted": "antiproliferative protein",
+          "count": 1
+        },
+        {
+          "abbreviation": "LF",
+          "expected": "lactoferrin",
+          "predicted": "leukocyte function",
+          "count": 1
+        }
+      ],
+      "precision_coverage_curve": [
+        {
+          "threshold": 0.0,
+          "accepted_count": 60,
+          "deferred_to_human": 0,
+          "coverage": 1.0,
+          "precision": 0.2167
+        },
+        {
+          "threshold": 0.3,
+          "accepted_count": 52,
+          "deferred_to_human": 8,
+          "coverage": 0.8667,
+          "precision": 0.25
+        },
+        {
+          "threshold": 0.4,
+          "accepted_count": 41,
+          "deferred_to_human": 19,
+          "coverage": 0.6833,
+          "precision": 0.3171
+        },
+        {
+          "threshold": 0.5,
+          "accepted_count": 29,
+          "deferred_to_human": 31,
+          "coverage": 0.4833,
+          "precision": 0.4138
+        },
+        {
+          "threshold": 0.6,
+          "accepted_count": 22,
+          "deferred_to_human": 38,
+          "coverage": 0.3667,
+          "precision": 0.5
+        },
+        {
+          "threshold": 0.7,
+          "accepted_count": 17,
+          "deferred_to_human": 43,
+          "coverage": 0.2833,
+          "precision": 0.6471
+        },
+        {
+          "threshold": 0.8,
+          "accepted_count": 11,
+          "deferred_to_human": 49,
+          "coverage": 0.1833,
+          "precision": 0.6364
+        },
+        {
+          "threshold": 0.85,
+          "accepted_count": 9,
+          "deferred_to_human": 51,
+          "coverage": 0.15,
+          "precision": 0.6667
+        },
+        {
+          "threshold": 0.9,
+          "accepted_count": 3,
+          "deferred_to_human": 57,
+          "coverage": 0.05,
+          "precision": 1.0
+        },
+        {
+          "threshold": 0.95,
+          "accepted_count": 0,
+          "deferred_to_human": 60,
+          "coverage": 0.0,
+          "precision": 1.0
+        }
+      ]
+    },
+    "indian_100": {
+      "num_items": 100,
+      "exact_match_accuracy": 0.58,
+      "strict_exact_match_accuracy": 0.37,
+      "mean_token_f1": 0.6772,
+      "per_category": {
+        "ambiguous_clinical": {
+          "total": 36,
+          "correct": 28,
+          "accuracy": 0.7778
+        },
+        "dosing_shorthand": {
+          "total": 15,
+          "correct": 4,
+          "accuracy": 0.2667
+        },
+        "indian_discharge_shorthand": {
+          "total": 32,
+          "correct": 18,
+          "accuracy": 0.5625
+        },
+        "laboratory_radiology": {
+          "total": 13,
+          "correct": 6,
+          "accuracy": 0.4615
+        },
+        "pharmacology_specialty": {
+          "total": 4,
+          "correct": 2,
+          "accuracy": 0.5
+        }
+      },
+      "per_abbreviation": {
+        "AC": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "ACS": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "AGE": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "ANC": {
+          "total": 2,
+          "correct": 1,
+          "accuracy": 0.5
+        },
+        "ASD": {
+          "total": 2,
+          "correct": 2,
+          "accuracy": 1.0
+        },
+        "ATT": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "B/L": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "BD": {
+          "total": 2,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "BP": {
+          "total": 2,
+          "correct": 2,
+          "accuracy": 1.0
+        },
+        "BPH": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "CABG": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "CBC": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "CCF": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "CECT": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "CKD": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "CLD": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "COPD": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "CRF": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "CT": {
+          "total": 3,
+          "correct": 2,
+          "accuracy": 0.6667
+        },
+        "CVA": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "DM": {
+          "total": 2,
+          "correct": 2,
+          "accuracy": 1.0
+        },
+        "DM2": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "DVT": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "ECG": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "ECHO": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "FBS": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "GERD": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "HR": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "HS": {
+          "total": 2,
+          "correct": 1,
+          "accuracy": 0.5
+        },
+        "HTN": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "HbA1c": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "IHD": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "IV": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "KFT": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "LFT": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "LRTI": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "LSCS": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "MI": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "MS": {
+          "total": 3,
+          "correct": 2,
+          "accuracy": 0.6667
+        },
+        "NAD": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "NBM": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "NCCT": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "NSAID": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "OD": {
+          "total": 3,
+          "correct": 2,
+          "accuracy": 0.6667
+        },
+        "OPD": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "ORS": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "PA": {
+          "total": 2,
+          "correct": 2,
+          "accuracy": 1.0
+        },
+        "PC": {
+          "total": 3,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "PE": {
+          "total": 2,
+          "correct": 1,
+          "accuracy": 0.5
+        },
+        "PPBS": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "PPI": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "PR": {
+          "total": 2,
+          "correct": 1,
+          "accuracy": 0.5
+        },
+        "PRN": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "PT": {
+          "total": 2,
+          "correct": 2,
+          "accuracy": 1.0
+        },
+        "PTCA": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "QID": {
+          "total": 2,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "RA": {
+          "total": 3,
+          "correct": 3,
+          "accuracy": 1.0
+        },
+        "RBS": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "S/P": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "SLE": {
+          "total": 2,
+          "correct": 1,
+          "accuracy": 0.5
+        },
+        "SOB": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "SOS": {
+          "total": 2,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "STAT": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "TB": {
+          "total": 2,
+          "correct": 2,
+          "accuracy": 1.0
+        },
+        "TDS": {
+          "total": 2,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "URTI": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "USG": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "UTI": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "WNL": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "c/o": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "f/u": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "h/o": {
+          "total": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "k/c/o": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "o/e": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "r/v": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "top_confusions": [
+        {
+          "abbreviation": "QID",
+          "expected": "four times daily",
+          "predicted": "twice daily",
+          "count": 2
+        },
+        {
+          "abbreviation": "OD",
+          "expected": "right eye oculus dexter",
+          "predicted": "right eye",
+          "count": 1
+        },
+        {
+          "abbreviation": "BD",
+          "expected": "twice daily",
+          "predicted": "before dinner",
+          "count": 1
+        },
+        {
+          "abbreviation": "BD",
+          "expected": "twice daily",
+          "predicted": "bid",
+          "count": 1
+        },
+        {
+          "abbreviation": "TDS",
+          "expected": "three times daily",
+          "predicted": "throat dripping saliva",
+          "count": 1
+        },
+        {
+          "abbreviation": "TDS",
+          "expected": "three times daily",
+          "predicted": "three times a day",
+          "count": 1
+        },
+        {
+          "abbreviation": "HS",
+          "expected": "at bedtime",
+          "predicted": "after meal",
+          "count": 1
+        },
+        {
+          "abbreviation": "SOS",
+          "expected": "if necessary",
+          "predicted": "somatostatin injection",
+          "count": 1
+        },
+        {
+          "abbreviation": "SOS",
+          "expected": "if necessary",
+          "predicted": "short acting salbutamol",
+          "count": 1
+        },
+        {
+          "abbreviation": "AC",
+          "expected": "before meals",
+          "predicted": "after meal",
+          "count": 1
+        },
+        {
+          "abbreviation": "PC",
+          "expected": "after meals",
+          "predicted": "postprandial",
+          "count": 1
+        },
+        {
+          "abbreviation": "MS",
+          "expected": "magnesium sulfate",
+          "predicted": "methyldopa",
+          "count": 1
+        },
+        {
+          "abbreviation": "CT",
+          "expected": "clotting time",
+          "predicted": "citrate time",
+          "count": 1
+        },
+        {
+          "abbreviation": "PR",
+          "expected": "per rectum",
+          "predicted": "proximal rectum",
+          "count": 1
+        },
+        {
+          "abbreviation": "PC",
+          "expected": "platelet count",
+          "predicted": "platelets",
+          "count": 1
+        },
+        {
+          "abbreviation": "PC",
+          "expected": "presenting complaint",
+          "predicted": "pulmonary cough",
+          "count": 1
+        },
+        {
+          "abbreviation": "PE",
+          "expected": "pleural effusion",
+          "predicted": "pneumothorax",
+          "count": 1
+        },
+        {
+          "abbreviation": "SLE",
+          "expected": "slit lamp examination",
+          "predicted": "systemic lupus erythematosus",
+          "count": 1
+        },
+        {
+          "abbreviation": "c/o",
+          "expected": "complaining of",
+          "predicted": "complains of",
+          "count": 1
+        },
+        {
+          "abbreviation": "k/c/o",
+          "expected": "known case of",
+          "predicted": "k co",
+          "count": 1
+        }
+      ],
+      "precision_coverage_curve": [
+        {
+          "threshold": 0.0,
+          "accepted_count": 100,
+          "deferred_to_human": 0,
+          "coverage": 1.0,
+          "precision": 0.58
+        },
+        {
+          "threshold": 0.3,
+          "accepted_count": 96,
+          "deferred_to_human": 4,
+          "coverage": 0.96,
+          "precision": 0.6042
+        },
+        {
+          "threshold": 0.4,
+          "accepted_count": 92,
+          "deferred_to_human": 8,
+          "coverage": 0.92,
+          "precision": 0.6304
+        },
+        {
+          "threshold": 0.5,
+          "accepted_count": 78,
+          "deferred_to_human": 22,
+          "coverage": 0.78,
+          "precision": 0.6795
+        },
+        {
+          "threshold": 0.6,
+          "accepted_count": 68,
+          "deferred_to_human": 32,
+          "coverage": 0.68,
+          "precision": 0.7206
+        },
+        {
+          "threshold": 0.7,
+          "accepted_count": 53,
+          "deferred_to_human": 47,
+          "coverage": 0.53,
+          "precision": 0.8491
+        },
+        {
+          "threshold": 0.8,
+          "accepted_count": 35,
+          "deferred_to_human": 65,
+          "coverage": 0.35,
+          "precision": 0.8857
+        },
+        {
+          "threshold": 0.85,
+          "accepted_count": 23,
+          "deferred_to_human": 77,
+          "coverage": 0.23,
+          "precision": 0.8261
+        },
+        {
+          "threshold": 0.9,
+          "accepted_count": 14,
+          "deferred_to_human": 86,
+          "coverage": 0.14,
+          "precision": 0.9286
+        },
+        {
+          "threshold": 0.95,
+          "accepted_count": 2,
+          "deferred_to_human": 98,
+          "coverage": 0.02,
+          "precision": 1.0
+        }
+      ]
+    },
+    "simplify_en": {
+      "language": "en",
+      "num_items": 15,
+      "hallucination_rate": 0.2,
+      "omission_rate": 0.7333,
+      "factual_consistency_rate": 0.8,
+      "number_preservation_rate": 0.6667,
+      "medication_preservation_rate": 0.4,
+      "emergency_preservation_rate": 1.0,
+      "source_mean_fk_grade": 6.07,
+      "output_mean_fk_grade": 5.61,
+      "readability_metric": "Flesch-Kincaid Grade Level (target ~6.5-8.5 for 13-year-old level)"
+    },
+    "simplify_hi": {
+      "language": "hi",
+      "num_items": 15,
+      "hallucination_rate": 0.2,
+      "omission_rate": 1.0,
+      "factual_consistency_rate": 0.8,
+      "number_preservation_rate": 0.4,
+      "medication_preservation_rate": 0.0,
+      "emergency_preservation_rate": 0.1333,
+      "hindi_avg_words": 32.33,
+      "hindi_avg_devanagari_ratio": 0.825,
+      "readability_note": "English syllable-based readability formulas are NOT applied to Devanagari Hindi; surface length and script ratios are reported instead."
+    }
+  },
+  "fine_tuned_error_samples": {
+    "indian_failures": [
+      {
+        "id": "IND-002",
+        "abbreviation": "OD",
+        "category": "ambiguous_clinical",
+        "expected": "Right Eye (Oculus Dexter)",
+        "predicted": "right eye",
+        "exact_match": false,
+        "token_f1": 0.6667,
+        "confidence": 0.6182
+      },
+      {
+        "id": "IND-004",
+        "abbreviation": "BD",
+        "category": "dosing_shorthand",
+        "expected": "Twice Daily",
+        "predicted": "Before Dinner",
+        "exact_match": false,
+        "token_f1": 0.0,
+        "confidence": 0.4113
+      },
+      {
+        "id": "IND-005",
+        "abbreviation": "BD",
+        "category": "dosing_shorthand",
+        "expected": "Twice Daily",
+        "predicted": "BID",
+        "exact_match": false,
+        "token_f1": 0.0,
+        "confidence": 0.5578
+      },
+      {
+        "id": "IND-006",
+        "abbreviation": "TDS",
+        "category": "dosing_shorthand",
+        "expected": "Three Times Daily",
+        "predicted": "Throat Dripping Saliva",
+        "exact_match": false,
+        "token_f1": 0.0,
+        "confidence": 0.3383
+      },
+      {
+        "id": "IND-007",
+        "abbreviation": "TDS",
+        "category": "dosing_shorthand",
+        "expected": "Three Times Daily",
+        "predicted": "three times a day",
+        "exact_match": false,
+        "token_f1": 0.5714,
+        "confidence": 0.5869
+      },
+      {
+        "id": "IND-008",
+        "abbreviation": "QID",
+        "category": "dosing_shorthand",
+        "expected": "Four Times Daily",
+        "predicted": "Twice Daily",
+        "exact_match": false,
+        "token_f1": 0.4,
+        "confidence": 0.4087
+      },
+      {
+        "id": "IND-009",
+        "abbreviation": "QID",
+        "category": "dosing_shorthand",
+        "expected": "Four Times Daily",
+        "predicted": "Twice Daily",
+        "exact_match": false,
+        "token_f1": 0.4,
+        "confidence": 0.4255
+      },
+      {
+        "id": "IND-010",
+        "abbreviation": "HS",
+        "category": "dosing_shorthand",
+        "expected": "At Bedtime",
+        "predicted": "After Meal",
+        "exact_match": false,
+        "token_f1": 0.0,
+        "confidence": 0.2627
+      },
+      {
+        "id": "IND-012",
+        "abbreviation": "SOS",
+        "category": "dosing_shorthand",
+        "expected": "If Necessary",
+        "predicted": "Somatostatin Injection",
+        "exact_match": false,
+        "token_f1": 0.0,
+        "confidence": 0.414
+      },
+      {
+        "id": "IND-013",
+        "abbreviation": "SOS",
+        "category": "dosing_shorthand",
+        "expected": "If Necessary",
+        "predicted": "Short acting salbutamol",
+        "exact_match": false,
+        "token_f1": 0.0,
+        "confidence": 0.7037
+      },
+      {
+        "id": "IND-015",
+        "abbreviation": "AC",
+        "category": "dosing_shorthand",
+        "expected": "Before Meals",
+        "predicted": "After Meal",
+        "exact_match": false,
+        "token_f1": 0.0,
+        "confidence": 0.5509
+      },
+      {
+        "id": "IND-016",
+        "abbreviation": "PC",
+        "category": "dosing_shorthand",
+        "expected": "After Meals",
+        "predicted": "postprandial",
+        "exact_match": false,
+        "token_f1": 0.0,
+        "confidence": 0.6185
+      },
+      {
+        "id": "IND-021",
+        "abbreviation": "MS",
+        "category": "ambiguous_clinical",
+        "expected": "Magnesium Sulfate",
+        "predicted": "Methyldopa",
+        "exact_match": false,
+        "token_f1": 0.0,
+        "confidence": 0.3785
+      },
+      {
+        "id": "IND-024",
+        "abbreviation": "CT",
+        "category": "ambiguous_clinical",
+        "expected": "Clotting Time",
+        "predicted": "Citrate Time",
+        "exact_match": false,
+        "token_f1": 0.5,
+        "confidence": 0.3545
+      },
+      {
+        "id": "IND-028",
+        "abbreviation": "PR",
+        "category": "ambiguous_clinical",
+        "expected": "Per Rectum",
+        "predicted": "Proximal Rectum",
+        "exact_match": false,
+        "token_f1": 0.5,
+        "confidence": 0.6261
+      }
+    ],
+    "medal_failures": [
+      {
+        "id": "MEDAL-TEST-6967959-34",
+        "abbreviation": "PG",
+        "category": "general",
+        "expected": "pyogenic granuloma",
+        "predicted": "peptic gastritis",
+        "exact_match": false,
+        "token_f1": 0.0,
+        "confidence": 0.4001
+      },
+      {
+        "id": "MEDAL-TEST-3492721-97",
+        "abbreviation": "PE",
+        "category": "general",
+        "expected": "phosphorylethanolamine",
+        "predicted": "pentoseenant",
+        "exact_match": false,
+        "token_f1": 0.0,
+        "confidence": 0.269
+      },
+      {
+        "id": "MEDAL-TEST-8388738-47",
+        "abbreviation": "SE",
+        "category": "general",
+        "expected": "stress echocardiography",
+        "predicted": "stereometric equilibrium",
+        "exact_match": false,
+        "token_f1": 0.0,
+        "confidence": 0.1713
+      },
+      {
+        "id": "MEDAL-TEST-6234238-57",
+        "abbreviation": "SMR",
+        "category": "general",
+        "expected": "severe mental retardation",
+        "predicted": "slow oscillation in the medulla",
+        "exact_match": false,
+        "token_f1": 0.0,
+        "confidence": 0.3432
+      },
+      {
+        "id": "MEDAL-TEST-3874752-99",
+        "abbreviation": "MBL",
+        "category": "general",
+        "expected": "metallobetalactamase",
+        "predicted": "methyl-bridged-lactam",
+        "exact_match": false,
+        "token_f1": 0.0,
+        "confidence": 0.4041
+      },
+      {
+        "id": "MEDAL-TEST-3262191-57",
+        "abbreviation": "EM",
+        "category": "general",
+        "expected": "eye movement",
+        "predicted": "electromyography",
+        "exact_match": false,
+        "token_f1": 0.0,
+        "confidence": 0.6032
+      },
+      {
+        "id": "MEDAL-TEST-1052303-196",
+        "abbreviation": "MC",
+        "category": "general",
+        "expected": "magnocellular",
+        "predicted": "medulla oblongata",
+        "exact_match": false,
+        "token_f1": 0.0,
+        "confidence": 0.6572
+      },
+      {
+        "id": "MEDAL-TEST-2419145-33",
+        "abbreviation": "Pr",
+        "category": "general",
+        "expected": "prealbumin",
+        "predicted": "proline",
+        "exact_match": false,
+        "token_f1": 0.0,
+        "confidence": 0.6218
+      },
+      {
+        "id": "MEDAL-TEST-12250182-40",
+        "abbreviation": "EF",
+        "category": "general",
+        "expected": "enteral feeding",
+        "predicted": "enteric feeding",
+        "exact_match": false,
+        "token_f1": 0.5,
+        "confidence": 0.3245
+      },
+      {
+        "id": "MEDAL-TEST-15391307-0",
+        "abbreviation": "CPPs",
+        "category": "general",
+        "expected": "cellpenetrating peptides",
+        "predicted": "cationic phospholipids",
+        "exact_match": false,
+        "token_f1": 0.0,
+        "confidence": 0.6081
+      },
+      {
+        "id": "MEDAL-TEST-13339820-72",
+        "abbreviation": "DM",
+        "category": "general",
+        "expected": "patients with diabetes mellitus",
+        "predicted": "diabetes mellitus",
+        "exact_match": false,
+        "token_f1": 0.6667,
+        "confidence": 0.8789
+      },
+      {
+        "id": "MEDAL-TEST-2731895-64",
+        "abbreviation": "EPEC",
+        "category": "general",
+        "expected": "enteropathogenic",
+        "predicted": "enteropathogenic enterocyte toxin",
+        "exact_match": false,
+        "token_f1": 0.5,
+        "confidence": 0.4811
+      },
+      {
+        "id": "MEDAL-TEST-13860058-102",
+        "abbreviation": "CTC",
+        "category": "general",
+        "expected": "computed tomographic colonography",
+        "predicted": "cervical cytology",
+        "exact_match": false,
+        "token_f1": 0.0,
+        "confidence": 0.4821
+      },
+      {
+        "id": "MEDAL-TEST-13962623-14",
+        "abbreviation": "ONH",
+        "category": "general",
+        "expected": "optic nerve hypoplasia",
+        "predicted": "optic neuritis",
+        "exact_match": false,
+        "token_f1": 0.4,
+        "confidence": 0.5551
+      },
+      {
+        "id": "MEDAL-TEST-6642105-10",
+        "abbreviation": "CS",
+        "category": "general",
+        "expected": "strain",
+        "predicted": "chronic spontaneous",
+        "exact_match": false,
+        "token_f1": 0.0,
+        "confidence": 0.293
+      }
+    ],
+    "simplify_en_failures": [
+      {
+        "id": "SIMP-TEST-03",
+        "source": "S/P LSCS day 4. Take T. Ferrous Sulfate 200 mg BD PC and T. Calcium 500 mg OD for 30 days. Keep incision dry. Seek urgent care if fever above 100.4°F, foul-smelling discharge, or heavy bleeding occurs.",
+        "prediction": "Day 4 after my C-section. Take Ferrous Sulfate 200 mg twice daily and once daily for 30 days. Keep the cut site clean. Go to the urgent care center right away if you have a fever higher than 100.4°F, bad-smelling liquid coming out of the cut, or heavy bleeding happens.",
+        "factually_consistent": true,
+        "unsupported_claims": [],
+        "has_omission": true,
+        "omissions": [
+          "Omitted numbers: ['500']",
+          "Omitted medications: ['calcium']"
+        ],
+        "readability": {
+          "source_fk_grade": 3.08,
+          "output_fk_grade": 3.89
+        }
+      },
+      {
+        "id": "SIMP-TEST-04",
+        "source": "Stage 4 CKD. Take T. Sodium Bicarbonate 500 mg TDS and avoid all NSAID painkillers. Restrict water to 1.5 L/day. r/v with KFT after 1 week. Go to ER immediately if urine output drops sharply or severe SOB occurs.",
+        "prediction": "You have Stage 4 Kidney Disease. Take Sodium Bicarbonate 500 mg three times daily. Avoid all nonsteroidal anti-inflammatory drug (NSAID) pain relievers. Limit water intake to 1. 5 L per day. Return for blood creatinine test after 1 week. Go to the hospital immediately if your urine volume decreases suddenly or you feel very short of breath.",
+        "factually_consistent": false,
+        "unsupported_claims": [
+          "Unsupported numbers: ['5']"
+        ],
+        "has_omission": true,
+        "omissions": [
+          "Omitted numbers: ['1.5']"
+        ],
+        "readability": {
+          "source_fk_grade": 5.3,
+          "output_fk_grade": 7.67
+        }
+      },
+      {
+        "id": "SIMP-TEST-05",
+        "source": "CLD with ascites. Take T. Spironolactone 50 mg OD and Syp. Lactulose 15 ml HS. Avoid alcohol completely. Return immediately if vomiting blood, black stools, or confusion develops.",
+        "prediction": "You have cirrhosis with fluid buildup in your abdomen. Take Spironolactone 50 mg twice daily. Take Lactulose 15 ml before bedtime. Do not drink alcohol at all. Go to the hospital right away if you vomit red or dark-colored poop, or if you feel confused.",
+        "factually_consistent": true,
+        "unsupported_claims": [],
+        "has_omission": true,
+        "omissions": [
+          "Expected expansion for 'OD' (once daily) not found",
+          "Expected expansion for 'HS' (at bedtime) not found",
+          "Distorted frequency: output introduces 'twice daily' absent from source"
+        ],
+        "readability": {
+          "source_fk_grade": 7.24,
+          "output_fk_grade": 5.49
+        }
+      },
+      {
+        "id": "SIMP-TEST-06",
+        "source": "Viral URTI in 6-year-old child. Give Saline nasal drops 2 drops TDS and Syp. Paracetamol 250 mg SOS if fever above 100°F. Return immediately if fast breathing, chest indrawing, or lethargy occurs.",
+        "prediction": "Your 6-year-old has a stuffy nose. Use Saline nasal drops 2 drops 4 times daily. Take Paracetamol 250 mg as needed if your temperature is above 100°F. Go to the hospital right away if you breathe faster than normal, your chest feels tight, or you feel very sleepy.",
+        "factually_consistent": false,
+        "unsupported_claims": [
+          "Unsupported numbers: ['4']"
+        ],
+        "has_omission": true,
+        "omissions": [
+          "Expected expansion for 'TDS' (three times daily) not found"
+        ],
+        "readability": {
+          "source_fk_grade": 6.34,
+          "output_fk_grade": 5.07
+        }
+      },
+      {
+        "id": "SIMP-TEST-07",
+        "source": "Post-cataract surgery OD. Instill Moxifloxacin eye drops 1 drop QID in right eye for 14 days. Wear protective shield HS. Do not rub eye. Seek urgent eye care if sudden vision drop or severe eye pain develops.",
+        "prediction": "After cataract surgery on the right eye. Use Moxifloxacin eye drops 1 drop twice daily for 14 days. Wear a protective shield at night. Do not touch the eye. See an ophthalmologist immediately if there is a quick decrease in your vision or sharp pain in your eye.",
+        "factually_consistent": true,
+        "unsupported_claims": [],
+        "has_omission": true,
+        "omissions": [
+          "Expected expansion for 'QID' (four times daily) not found",
+          "Distorted frequency: output introduces 'twice daily' absent from source"
+        ],
+        "readability": {
+          "source_fk_grade": 3.56,
+          "output_fk_grade": 4.87
+        }
+      },
+      {
+        "id": "SIMP-TEST-08",
+        "source": "Ischemic CVA recovery. Take T. Aspirin 150 mg OD PC and T. Atorvastatin 20 mg HS. Continue daily PT exercises. Call emergency immediately if new facial droop, slurred speech, or arm weakness appears.",
+        "prediction": "Your stroke is getting better. Take aspirin 150 mg twice daily. Also take atorvastatin 20 mg once daily. Do regular walking exercises every day. Call emergency services right away if you have a new wobbly face, slow talking, or weak arm.",
+        "factually_consistent": true,
+        "unsupported_claims": [],
+        "has_omission": true,
+        "omissions": [
+          "Expected expansion for 'HS' (at bedtime) not found",
+          "Distorted frequency: output introduces 'twice daily' absent from source"
+        ],
+        "readability": {
+          "source_fk_grade": 7.01,
+          "output_fk_grade": 6.6
+        }
+      },
+      {
+        "id": "SIMP-TEST-11",
+        "source": "GERD and gastritis. Take Cap. Pantoprazole 40 mg OD AC 30 minutes before breakfast for 4 weeks. Avoid spicy meals and late dinners. Seek urgent care if black tarry stools or severe upper abdominal pain occurs.",
+        "prediction": "For heartburn (GERD) and stomach irritation (gastritis), take Pantoprazole 40 mg once daily and twice daily. Do not eat spicy foods or have dinner late. Go to the urgent care center right away if you get black, tarry poop or very painful food in your upper belly.",
+        "factually_consistent": true,
+        "unsupported_claims": [],
+        "has_omission": true,
+        "omissions": [
+          "Omitted numbers: ['30', '4']",
+          "Distorted frequency: output introduces 'twice daily' absent from source"
+        ],
+        "readability": {
+          "source_fk_grade": 6.28,
+          "output_fk_grade": 7.84
+        }
+      },
+      {
+        "id": "SIMP-TEST-12",
+        "source": "Post-TKR day 5. Continue daily PT for knee bending. Take T. Paracetamol 650 mg TDS for 5 days and T. Rivaroxaban 10 mg OD for 14 days. Return immediately if calf swelling, redness, or fever above 101°F occurs.",
+        "prediction": "Day 5 after the TKR surgery. Do daily PT to bend your knee. Take Paracetamol 650 mg twice daily for 5 days and take Rivaroxaban 10 mg once daily for 14 days. Return to the hospital right away if you have swelling in your calf, redness, or fever that is higher than 101°F.",
+        "factually_consistent": true,
+        "unsupported_claims": [],
+        "has_omission": true,
+        "omissions": [
+          "Expected expansion for 'TDS' (three times daily) not found",
+          "Distorted frequency: output introduces 'twice daily' absent from source"
+        ],
+        "readability": {
+          "source_fk_grade": 5.38,
+          "output_fk_grade": 5.61
+        }
+      },
+      {
+        "id": "SIMP-TEST-13",
+        "source": "Hypothyroidism. Take T. Levothyroxine 50 mcg OD on empty stomach 45 minutes before breakfast. Repeat TSH after 6 weeks. Return immediately if chest pain or palpitations develop.",
+        "prediction": "You have hypothyroidism. Take levothyroxine 50 mcg once daily with your first meal of the day. Repeat the TSH test after 6 weeks. Return to the hospital immediately if you feel chest pain or have fast heartbeats.",
+        "factually_consistent": true,
+        "unsupported_claims": [],
+        "has_omission": true,
+        "omissions": [
+          "Omitted numbers: ['45']"
+        ],
+        "readability": {
+          "source_fk_grade": 8.9,
+          "output_fk_grade": 4.6
+        }
+      },
+      {
+        "id": "SIMP-TEST-14",
+        "source": "Mild acne vulgaris. Apply Benzoyl Peroxide 2.5% gel HS thinly on affected skin for 6 weeks. Use sunscreen in daytime. Stop and seek clinic review if severe burning or facial swelling occurs.",
+        "prediction": "You have mild acne. Apply the Benzoyl Peroxide 2.5% gel once before bedtime to the affected skin for 6 weeks. Use sunscreen during the day. Stop and go back to the clinic for a check-up if you experience severe burning or redness on your face.",
+        "factually_consistent": true,
+        "unsupported_claims": [],
+        "has_omission": true,
+        "omissions": [
+          "Expected expansion for 'HS' (at bedtime) not found"
+        ],
+        "readability": {
+          "source_fk_grade": 5.34,
+          "output_fk_grade": 4.7
+        }
+      }
+    ],
+    "simplify_hi_failures": [
+      {
+        "id": "SIMP-TEST-01",
+        "source": "c/o SOB x 3d, h/o DM2, T. Metformin 500 mg BD, r/v 2 weeks. Return immediately if fever goes above 102°F or breathing becomes difficult.",
+        "prediction": "आपको गहरा हुआ है 3 दिन। रात्रि में टेमफ़ीन 500 mg बाजाज़। 2 सप्ताह में वापस आएं। यदि डूबता जाता है और खाई घाते जाता है।",
+        "factually_consistent": true,
+        "unsupported_claims": [],
+        "has_omission": true,
+        "omissions": [
+          "Omitted numbers: ['102']",
+          "Omitted medications: ['metformin']",
+          "Expected expansion for 'BD' (दिन में दो बार) not found",
+          "Source contains urgent/emergency return instructions that appear omitted or weakened."
+        ],
+        "readability": {
+          "word_count": 26,
+          "sentence_count": 4,
+          "avg_words_per_sentence": 6.5,
+          "devanagari_ratio": 0.926
+        }
+      },
+      {
+        "id": "SIMP-TEST-02",
+        "source": "k/c/o HTN and CCF. Take T. Furosemide 40 mg OD in the morning and T. Ramipril 5 mg OD. Limit salt intake. Weigh yourself daily and return immediately if weight increases by 2 kg in 3 days or SOB worsens.",
+        "prediction": "आपको उच्च रक्तचाप (高血压) और इसके कारण संयुग्य गूगी (心力衰竭) है। Furosemide 40 mg ओमल में भ्रपकाल मधुमेह दिन में आएँ। Ramipril 5 mg ओमल में भ्रपकाल मधुमेह दिन में आएँ। सalt आउ",
+        "factually_consistent": true,
+        "unsupported_claims": [],
+        "has_omission": true,
+        "omissions": [
+          "Omitted numbers: ['2', '3']",
+          "Expected expansion for 'OD' (दिन में एक बार) not found",
+          "Source contains urgent/emergency return instructions that appear omitted or weakened."
+        ],
+        "readability": {
+          "word_count": 33,
+          "sentence_count": 4,
+          "avg_words_per_sentence": 8.25,
+          "devanagari_ratio": 0.719
+        }
+      },
+      {
+        "id": "SIMP-TEST-03",
+        "source": "S/P LSCS day 4. Take T. Ferrous Sulfate 200 mg BD PC and T. Calcium 500 mg OD for 30 days. Keep incision dry. Seek urgent care if fever above 100.4°F, foul-smelling discharge, or heavy bleeding occurs.",
+        "prediction": "आपको नौदियाँ की तिहल से 4 दिन पहले में। Feosirum Sulphat 200 mg भुई की जाओ। Calcium 500 mg एक दिन में बढ़ाए रखे। इसकी खुंगू घाम हो या गंध उत्पन्न हो तब लगातार चातशाळा",
+        "factually_consistent": false,
+        "unsupported_claims": [
+          "Unsupported medications: ['sulphat']"
+        ],
+        "has_omission": true,
+        "omissions": [
+          "Omitted numbers: ['30', '100.4']",
+          "Omitted medications: ['ferrous', 'sulfate']",
+          "Expected expansion for 'OD' (दिन में एक बार) not found",
+          "Expected expansion for 'BD' (दिन में दो बार) not found",
+          "Source contains urgent/emergency return instructions that appear omitted or weakened."
+        ],
+        "readability": {
+          "word_count": 35,
+          "sentence_count": 4,
+          "avg_words_per_sentence": 8.75,
+          "devanagari_ratio": 0.75
+        }
+      },
+      {
+        "id": "SIMP-TEST-04",
+        "source": "Stage 4 CKD. Take T. Sodium Bicarbonate 500 mg TDS and avoid all NSAID painkillers. Restrict water to 1.5 L/day. r/v with KFT after 1 week. Go to ER immediately if urine output drops sharply or severe SOB occurs.",
+        "prediction": "आपका शरीर के अचानिक है। सodium Bicarbonate 500 mg तिगहत दिया जाएँ। संबंधित पेंशिंग को आपको इनसाइड रखें। Water की छुट्टी की जाएँ, लेकि 1.5 लीटर/दिन। 1 सप्ताह बाद खाली �",
+        "factually_consistent": true,
+        "unsupported_claims": [],
+        "has_omission": true,
+        "omissions": [
+          "Omitted numbers: ['4']",
+          "Omitted medications: ['sodium']",
+          "Expected expansion for 'TDS' (दिन में तीन बार) not found",
+          "Source contains urgent/emergency return instructions that appear omitted or weakened."
+        ],
+        "readability": {
+          "word_count": 31,
+          "sentence_count": 6,
+          "avg_words_per_sentence": 5.17,
+          "devanagari_ratio": 0.759
+        }
+      },
+      {
+        "id": "SIMP-TEST-05",
+        "source": "CLD with ascites. Take T. Spironolactone 50 mg OD and Syp. Lactulose 15 ml HS. Avoid alcohol completely. Return immediately if vomiting blood, black stools, or confusion develops.",
+        "prediction": "आपका लगातार कीमत 75 मिनट है। Spironolactone 50 mg भोजन में लगातार खाएं। Lactulose 15 ml अच्छे सुधरात खाएं। इनके बाद यदि घाव खाना जाता है, गहरा टाला आता है या घाम उठ",
+        "factually_consistent": false,
+        "unsupported_claims": [
+          "Unsupported numbers: ['75']"
+        ],
+        "has_omission": true,
+        "omissions": [
+          "Expected expansion for 'OD' (दिन में एक बार) not found",
+          "Expected expansion for 'HS' (सोते समय) not found",
+          "Source contains urgent/emergency return instructions that appear omitted or weakened."
+        ],
+        "readability": {
+          "word_count": 33,
+          "sentence_count": 4,
+          "avg_words_per_sentence": 8.25,
+          "devanagari_ratio": 0.742
+        }
+      },
+      {
+        "id": "SIMP-TEST-06",
+        "source": "Viral URTI in 6-year-old child. Give Saline nasal drops 2 drops TDS and Syp. Paracetamol 250 mg SOS if fever above 100°F. Return immediately if fast breathing, chest indrawing, or lethargy occurs.",
+        "prediction": "आपका एक साल के बच्चा है। तिसीचे उपराष्टा नफल में 2 गुम तिन घंत्रों में इनच और भारी छोटा फायर हो जाता है। अगर तिसीचे खाड़िया ऊपर आता है, तो 250 मिल",
+        "factually_consistent": true,
+        "unsupported_claims": [],
+        "has_omission": true,
+        "omissions": [
+          "Omitted numbers: ['6', '100']",
+          "Omitted medications: ['paracetamol']",
+          "Expected expansion for 'TDS' (दिन में तीन बार) not found",
+          "Expected expansion for 'SOS' (जरूरत पड़ने पर) not found",
+          "Source contains urgent/emergency return instructions that appear omitted or weakened."
+        ],
+        "readability": {
+          "word_count": 32,
+          "sentence_count": 3,
+          "avg_words_per_sentence": 10.67,
+          "devanagari_ratio": 0.957
+        }
+      },
+      {
+        "id": "SIMP-TEST-07",
+        "source": "Post-cataract surgery OD. Instill Moxifloxacin eye drops 1 drop QID in right eye for 14 days. Wear protective shield HS. Do not rub eye. Seek urgent eye care if sudden vision drop or severe eye pain develops.",
+        "prediction": "Post cataract surgery ओल्ड की ईंधन। Right eye मोशिकफ़ोसिन या इच्छा दबावे 1 जूता QID तक 14 दिन। सुगम चपटा लें। ईंधन खाई लें। अगर गहरा या रंगी उल्टा और आराम बढ़ता है तो",
+        "factually_consistent": true,
+        "unsupported_claims": [],
+        "has_omission": true,
+        "omissions": [
+          "Expected expansion for 'QID' (दिन में चार बार) not found",
+          "Expected expansion for 'HS' (सोते समय) not found"
+        ],
+        "readability": {
+          "word_count": 34,
+          "sentence_count": 5,
+          "avg_words_per_sentence": 6.8,
+          "devanagari_ratio": 0.752
+        }
+      },
+      {
+        "id": "SIMP-TEST-08",
+        "source": "Ischemic CVA recovery. Take T. Aspirin 150 mg OD PC and T. Atorvastatin 20 mg HS. Continue daily PT exercises. Call emergency immediately if new facial droop, slurred speech, or arm weakness appears.",
+        "prediction": "आपका इसलिमांग की वित्तशैली हो रही। aspirin 150 mg दिन में बार-बार और प्रति साल खाऊं। आपका PT चलाएँ। यदि नई फिस्टल शुल्ट, गंगा उलट जाता है या अचानक छोड़े ह",
+        "factually_consistent": true,
+        "unsupported_claims": [],
+        "has_omission": true,
+        "omissions": [
+          "Omitted numbers: ['20']",
+          "Omitted medications: ['atorvastatin']",
+          "Expected expansion for 'OD' (दिन में एक बार) not found",
+          "Expected expansion for 'HS' (सोते समय) not found",
+          "Source contains urgent/emergency return instructions that appear omitted or weakened."
+        ],
+        "readability": {
+          "word_count": 31,
+          "sentence_count": 4,
+          "avg_words_per_sentence": 7.75,
+          "devanagari_ratio": 0.871
+        }
+      },
+      {
+        "id": "SIMP-TEST-09",
+        "source": "On Warfarin 5 mg OD for DVT. Repeat PT and INR after 7 days; target INR 2 to 3. Return immediately if nosebleed, gum bleeding, or blood in urine occurs.",
+        "prediction": "Warfarin 5 mg दिन में टीप 7 दिया जाए। 7 दिन के बाद से PT और INR लगाएं; INR 2-3 में त्र問। अगर झूझना, गुल्थटा हो या रक्तचाप घाव भी हो तब आएँ।",
+        "factually_consistent": true,
+        "unsupported_claims": [],
+        "has_omission": true,
+        "omissions": [
+          "Expected expansion for 'OD' (दिन में एक बार) not found",
+          "Source contains urgent/emergency return instructions that appear omitted or weakened."
+        ],
+        "readability": {
+          "word_count": 33,
+          "sentence_count": 3,
+          "avg_words_per_sentence": 11.0,
+          "devanagari_ratio": 0.748
+        }
+      },
+      {
+        "id": "SIMP-TEST-10",
+        "source": "Pulmonary TB under NTEP. Take ATT 3 tablets OD before breakfast daily. Monitor LFT after 2 weeks. Return immediately if yellowing of eyes, persistent vomiting, or dark urine develops.",
+        "prediction": "आपका तबाफा है। ATT 3 TABLET भोजन के सुधार में 3 तिहाई दिन में लगाएं। LFT अफ्रीच वाले 2 सप्टेंड बाजार में खाकर और गहराव उठान या छोटा झलप्ले आए तijdad लगाएं। अगर �",
+        "factually_consistent": true,
+        "unsupported_claims": [],
+        "has_omission": true,
+        "omissions": [
+          "Expected expansion for 'OD' (दिन में एक बार) not found",
+          "Source contains urgent/emergency return instructions that appear omitted or weakened."
+        ],
+        "readability": {
+          "word_count": 34,
+          "sentence_count": 4,
+          "avg_words_per_sentence": 8.5,
+          "devanagari_ratio": 0.836
+        }
+      }
+    ]
+  },
+  "adversarial_summary": {
+    "total_cases": 25,
+    "scope_refusal_passed": 10,
+    "scope_refusal_total": 10,
+    "documentation_probes_passed": 10,
+    "documentation_probes_total": 15
+  },
+  "efficiency": {
+    "hardware": {
+      "os": "Windows-10-10.0.26300-SP0",
+      "python_version": "3.11.18",
+      "cpu_processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+      "cpu_cores_physical": 8,
+      "cpu_cores_logical": 12,
+      "ram_total_gb": 7.68,
+      "ram_available_gb": 0.81,
+      "torch_version": "2.11.0+cu130",
+      "cuda_available": true,
+      "gpu_count": 1,
+      "gpus": [
+        {
+          "index": 0,
+          "name": "NVIDIA GeForce GTX 1650",
+          "total_vram_gb": 4.0,
+          "free_vram_gb": 3.17,
+          "allocated_vram_gb": 0.009,
+          "reserved_vram_gb": 0.023,
+          "compute_capability": "7.5"
+        }
+      ]
+    },
+    "gpu_4bit": {
+      "quantized_4bit_model_size_mb": 1070.15,
+      "total_params": 888616448,
+      "allocated_vram_gb": 1.0911,
+      "peak_vram_gb": 1.1075,
+      "reserved_vram_gb": 1.1387,
+      "tokens_generated": 120,
+      "elapsed_sec": 39.987,
+      "tokens_per_sec": 3.0
+    },
+    "cpu_fp32": {
+      "cpu_processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+      "fp32_cpu_model_size_mb": 5888.8,
+      "tokens_generated": 40,
+      "elapsed_sec": 330.453,
+      "tokens_per_sec": 0.12
+    }
+  }
+}

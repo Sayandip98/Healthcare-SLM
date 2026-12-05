@@ -1,0 +1,36 @@
+# Core ML / DL (install PyTorch CUDA build matching your driver first if using GPU)
+torch>=2.5.0
+transformers>=4.46.0
+datasets>=3.0.0
+accelerate>=1.0.0
+peft>=0.14.0
+trl>=0.12.0
+bitsandbytes>=0.45.0
+sentencepiece>=0.2.0
+safetensors>=0.4.5
+huggingface_hub>=0.25.0
+
+# Data & Scientific Computing
+pandas>=2.1.0
+numpy>=1.26.0
+scikit-learn>=1.5.0
+scipy>=1.13.0
+
+# NLP & Evaluation
+nltk>=3.9.0
+evaluate>=0.4.3
+rapidfuzz>=3.9.0
+textstat>=0.7.4
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# Visualization & UI
+matplotlib>=3.9.0
+seaborn>=0.13.0
+streamlit>=1.40.0
+
+# Config & Testing
+PyYAML>=6.0.1
+python-dotenv>=1.0.0
+pytest>=8.0.0
+psutil>=6.0.0
