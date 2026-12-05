@@ -12,8 +12,8 @@
 - **GPU:** `NVIDIA GeForce GTX 1650` (`4.0 GB` VRAM, CUDA `13.0` via `torch 2.11.0+cu130`, Compute Capability `7.5`)
 - **Dependency Check (`pip check`):** `No broken requirements found.`
 
-## 2. Files Inspected
-Inspected the entire repository: `config.yaml`, `configs/*.yaml`, `requirements.txt`, `.gitignore`, `.env.example`, `app.py`, `demo.py`, `README.md`, `baselines/*.py`, `src/data/*.py`, `src/models/*.py`, `src/training/*.py`, `src/evaluation/*.py`, `src/safety/*.py`, `src/utils/*.py`, `scripts/*`, `notebooks/*.ipynb`, `tests/*.py`, `data/test/indian_clinical_100.json`, and `reports/*`.
+## 2. Files Inspected & Submission Deliverables Verified
+Inspected the entire repository: `config.yaml`, `configs/*.yaml`, `requirements.txt`, `.gitignore`, `.env.example`, `app.py`, `demo.py`, `README.md`, `baselines/*.py`, `src/data/*.py`, `src/models/*.py`, `src/training/*.py`, `src/evaluation/*.py`, `src/safety/*.py`, `src/utils/*.py`, `scripts/*`, `notebooks/*.ipynb`, `tests/*.py`, `data/test/indian_clinical_100.json`, `data/custom_test_100.json`, `models/model_card.md`, `reports/technical_report.pdf` (verified `3` pages), `reports/final_report.md`, and `reports/model_card.md`.
 
 ## 3. Errors Discovered & Fixed During Audit
 1. **Hugging Face XET Download Stall on Windows:** `hf-xet 1.8.0` stalled at 0 bytes on `model.safetensors`; resolved by enforcing `HF_HUB_DISABLE_XET=1` and completing multi-range verified download (`3,087,467,144` bytes).

@@ -1,0 +1,1418 @@
+{
+  "metadata": {
+    "name": "Indian Clinical Practice Abbreviation Test Set (100 items)",
+    "version": "1.0.0",
+    "num_items": 100,
+    "contains_real_patient_data": false,
+    "references": [
+      "MoHFW Standard Treatment Guidelines (India)",
+      "ICMR Standard Treatment Workflows & Antimicrobial Guidelines",
+      "WHO Essential Medicines & ICD-10",
+      "RxNorm / NTEP Clinical Terminology"
+    ],
+    "note": "Independently authored held-out evaluation set; never mixed into training.",
+    "canonical_copy": "data/test/indian_clinical_100.json"
+  },
+  "items": [
+    {
+      "id": "IND-001",
+      "category": "dosing_shorthand",
+      "abbreviation": "OD",
+      "sentence": "k/c/o HTN, start T. Amlodipine 5 mg OD after breakfast and monitor BP daily.",
+      "candidates": [
+        "Once Daily",
+        "Right Eye (Oculus Dexter)",
+        "Overdose"
+      ],
+      "expected_expansion": "Once Daily",
+      "annotation_note": "Prescription frequency context ('5 mg OD after breakfast') per MoHFW STG / RxNorm.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-002",
+      "category": "ambiguous_clinical",
+      "abbreviation": "OD",
+      "sentence": "Ophthalmology OPD note: Blurred vision in OD with early nuclear cataract; advised slit lamp review.",
+      "candidates": [
+        "Right Eye (Oculus Dexter)",
+        "Once Daily",
+        "Overdose"
+      ],
+      "expected_expansion": "Right Eye (Oculus Dexter)",
+      "annotation_note": "Ophthalmology anatomical context ('vision in OD') per ICD-10 / WHO eye terminology.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-003",
+      "category": "ambiguous_clinical",
+      "abbreviation": "OD",
+      "sentence": "Emergency note: Young adult brought with suspected sedative OD; airway patent, GCS 13/15.",
+      "candidates": [
+        "Overdose",
+        "Once Daily",
+        "Right Eye (Oculus Dexter)"
+      ],
+      "expected_expansion": "Overdose",
+      "annotation_note": "Toxicology/emergency context ('suspected sedative OD') per WHO clinical coding.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-004",
+      "category": "dosing_shorthand",
+      "abbreviation": "BD",
+      "sentence": "c/o polyuria, newly detected DM2: T. Metformin 500 mg BD with meals, review after 2 weeks.",
+      "candidates": [
+        "Twice Daily",
+        "Bile Duct",
+        "Brain Death"
+      ],
+      "expected_expansion": "Twice Daily",
+      "annotation_note": "Latin 'bis in die' dosing shorthand standard in Indian prescriptions (MoHFW STG).",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-005",
+      "category": "dosing_shorthand",
+      "abbreviation": "BD",
+      "sentence": "Discharge advice: Tab. Amoxicillin-Clavulanate 625 mg BD for 5 days post dental extraction.",
+      "candidates": [
+        "Twice Daily",
+        "Bile Duct",
+        "Behcet Disease"
+      ],
+      "expected_expansion": "Twice Daily",
+      "annotation_note": "Antibiotic regimen dosing context ('625 mg BD for 5 days') per ICMR antimicrobial guidelines.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-006",
+      "category": "dosing_shorthand",
+      "abbreviation": "TDS",
+      "sentence": "Viral pharyngitis: Warm saline gargles TDS and Tab. Paracetamol 500 mg if febrile.",
+      "candidates": [
+        "Three Times Daily",
+        "Total Dissolved Solids",
+        "Transdermal System"
+      ],
+      "expected_expansion": "Three Times Daily",
+      "annotation_note": "Latin 'ter die sumendum' standard Indian prescription frequency (MoHFW STG).",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-007",
+      "category": "dosing_shorthand",
+      "abbreviation": "TDS",
+      "sentence": "AGE with mild dehydration: Continue ORS sips and Tab. Zinc 20 mg once daily; Domperidone 10 mg TDS before food.",
+      "candidates": [
+        "Three Times Daily",
+        "Total Dissolved Solids",
+        "Transvaginal Sonography"
+      ],
+      "expected_expansion": "Three Times Daily",
+      "annotation_note": "Antiemetic dosing schedule ('10 mg TDS before food') per Indian outpatient practice.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-008",
+      "category": "dosing_shorthand",
+      "abbreviation": "QID",
+      "sentence": "Acute bacterial conjunctivitis: Instill Moxifloxacin 0.5% eye drops QID in left eye for 7 days.",
+      "candidates": [
+        "Four Times Daily",
+        "Once Daily",
+        "Twice Daily"
+      ],
+      "expected_expansion": "Four Times Daily",
+      "annotation_note": "Latin 'quater in die' ophthalmic drop frequency per MoHFW ophthalmology STG.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-009",
+      "category": "dosing_shorthand",
+      "abbreviation": "QID",
+      "sentence": "Post-op pain protocol: Oral rinses with chlorhexidine solution QID after meals.",
+      "candidates": [
+        "Four Times Daily",
+        "Three Times Daily",
+        "At Bedtime"
+      ],
+      "expected_expansion": "Four Times Daily",
+      "annotation_note": "Four-times-daily rinse instruction ('QID after meals').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-010",
+      "category": "dosing_shorthand",
+      "abbreviation": "HS",
+      "sentence": "Dyslipidemia follow-up: Tab. Atorvastatin 20 mg HS, repeat fasting lipid profile in 3 months.",
+      "candidates": [
+        "At Bedtime",
+        "Heart Sounds",
+        "Hidradenitis Suppurativa"
+      ],
+      "expected_expansion": "At Bedtime",
+      "annotation_note": "Latin 'hora somni' dosing shorthand standard for statins in India (MoHFW/ICMR).",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-011",
+      "category": "ambiguous_clinical",
+      "abbreviation": "HS",
+      "sentence": "CVS examination: S1 S2 heard, normal HS, no murmur or pericardial rub auscultated.",
+      "candidates": [
+        "Heart Sounds",
+        "At Bedtime",
+        "Hepatosplenomegaly"
+      ],
+      "expected_expansion": "Heart Sounds",
+      "annotation_note": "Cardiovascular physical exam context ('S1 S2 heard, normal HS').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-012",
+      "category": "dosing_shorthand",
+      "abbreviation": "SOS",
+      "sentence": "Post-laparoscopic cholecystectomy: Tab. Paracetamol 650 mg SOS for fever above 100 F or incisional pain.",
+      "candidates": [
+        "If Necessary",
+        "Twice Daily",
+        "At Bedtime"
+      ],
+      "expected_expansion": "If Necessary",
+      "annotation_note": "Latin 'si opus sit' widely used in Indian discharge prescriptions for rescue dosing.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-013",
+      "category": "dosing_shorthand",
+      "abbreviation": "SOS",
+      "sentence": "Mild persistent asthma: Budesonide inhaler 2 puffs BD and Salbutamol MDI 2 puffs SOS for wheeze.",
+      "candidates": [
+        "If Necessary",
+        "Once Daily",
+        "Before Meals"
+      ],
+      "expected_expansion": "If Necessary",
+      "annotation_note": "Rescue bronchodilator context ('Salbutamol MDI 2 puffs SOS for wheeze') per GINA/ICMR.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-014",
+      "category": "dosing_shorthand",
+      "abbreviation": "PRN",
+      "sentence": "Chronic osteoarthritis knee: Tab. Acetaminophen 500 mg PRN for breakthrough joint pain, max 3 g/day.",
+      "candidates": [
+        "As Needed",
+        "Per Rectum",
+        "Pulse Rate"
+      ],
+      "expected_expansion": "As Needed",
+      "annotation_note": "Latin 'pro re nata' prescription context ('500 mg PRN for breakthrough pain').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-015",
+      "category": "dosing_shorthand",
+      "abbreviation": "AC",
+      "sentence": "GERD symptoms: Cap. Pantoprazole 40 mg OD AC 30 minutes before breakfast for 4 weeks.",
+      "candidates": [
+        "Before Meals",
+        "After Meals",
+        "Antecubital"
+      ],
+      "expected_expansion": "Before Meals",
+      "annotation_note": "Latin 'ante cibum' PPI timing instruction ('AC 30 minutes before breakfast').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-016",
+      "category": "dosing_shorthand",
+      "abbreviation": "PC",
+      "sentence": "Iron deficiency anemia: Tab. Ferrous Sulfate 200 mg BD PC to reduce gastric irritation.",
+      "candidates": [
+        "After Meals",
+        "Presenting Complaint",
+        "Platelet Count"
+      ],
+      "expected_expansion": "After Meals",
+      "annotation_note": "Latin 'post cibum' dosing instruction ('BD PC to reduce gastric irritation').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-017",
+      "category": "ambiguous_clinical",
+      "abbreviation": "PT",
+      "sentence": "Orthopedic discharge: Total knee replacement uncomplicated; continue daily PT for quadriceps strengthening.",
+      "candidates": [
+        "Physical Therapy",
+        "Prothrombin Time",
+        "Patient"
+      ],
+      "expected_expansion": "Physical Therapy",
+      "annotation_note": "Rehabilitation/orthopedic recovery context ('PT for quadriceps strengthening').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-018",
+      "category": "ambiguous_clinical",
+      "abbreviation": "PT",
+      "sentence": "Coagulation workup before liver biopsy: PT is 16.4 seconds with INR 1.38; repeat after vitamin K.",
+      "candidates": [
+        "Prothrombin Time",
+        "Physical Therapy",
+        "Patient"
+      ],
+      "expected_expansion": "Prothrombin Time",
+      "annotation_note": "Coagulation lab context ('PT is 16.4 seconds with INR 1.38').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-019",
+      "category": "ambiguous_clinical",
+      "abbreviation": "MS",
+      "sentence": "Cardiology echo: Rheumatic heart disease with severe MS, valve area 0.9 cm2 and LA enlargement.",
+      "candidates": [
+        "Mitral Stenosis",
+        "Multiple Sclerosis",
+        "Magnesium Sulfate"
+      ],
+      "expected_expansion": "Mitral Stenosis",
+      "annotation_note": "Echocardiography/valvular RHD context common in Indian cardiology.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-020",
+      "category": "ambiguous_clinical",
+      "abbreviation": "MS",
+      "sentence": "Neurology clinic: Relapsing-remitting MS with optic neuritis and periventricular demyelinating plaques on MRI.",
+      "candidates": [
+        "Multiple Sclerosis",
+        "Mitral Stenosis",
+        "Morphine Sulfate"
+      ],
+      "expected_expansion": "Multiple Sclerosis",
+      "annotation_note": "Neurology demyelination context ('optic neuritis and periventricular plaques').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-021",
+      "category": "ambiguous_clinical",
+      "abbreviation": "MS",
+      "sentence": "Obstetric ICU: Severe pre-eclampsia with hyperreflexia; Pritchard regimen IV/IM MS loading dose given.",
+      "candidates": [
+        "Magnesium Sulfate",
+        "Mitral Stenosis",
+        "Multiple Sclerosis"
+      ],
+      "expected_expansion": "Magnesium Sulfate",
+      "annotation_note": "Obstetric eclampsia prophylaxis context ('Pritchard regimen MS loading dose') per MoHFW LaQshya.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-022",
+      "category": "ambiguous_clinical",
+      "abbreviation": "CT",
+      "sentence": "Stroke emergency: Urgent NCCT head ruled out bleed; repeat CT brain planned after 24 hours.",
+      "candidates": [
+        "Computed Tomography",
+        "Chest Tube",
+        "Clotting Time"
+      ],
+      "expected_expansion": "Computed Tomography",
+      "annotation_note": "Neuroimaging radiology context ('NCCT head... repeat CT brain').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-023",
+      "category": "ambiguous_clinical",
+      "abbreviation": "CT",
+      "sentence": "Trauma ward: Right-sided hemopneumothorax drained via 28F intercostal CT connected to underwater seal.",
+      "candidates": [
+        "Chest Tube",
+        "Computed Tomography",
+        "Clotting Time"
+      ],
+      "expected_expansion": "Chest Tube",
+      "annotation_note": "Thoracic trauma drainage context ('28F intercostal CT connected to underwater seal').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-024",
+      "category": "ambiguous_clinical",
+      "abbreviation": "CT",
+      "sentence": "Pre-op hematology screen in rural PHC: Bleeding time 3 min, CT 6 min by capillary glass tube method.",
+      "candidates": [
+        "Clotting Time",
+        "Computed Tomography",
+        "Chest Tube"
+      ],
+      "expected_expansion": "Clotting Time",
+      "annotation_note": "Coagulation screening context ('Bleeding time 3 min, CT 6 min').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-025",
+      "category": "ambiguous_clinical",
+      "abbreviation": "BP",
+      "sentence": "Hypertension OPD: BP recorded as 148/92 mmHg in right arm sitting posture.",
+      "candidates": [
+        "Blood Pressure",
+        "Benzoyl Peroxide",
+        "Bipolar"
+      ],
+      "expected_expansion": "Blood Pressure",
+      "annotation_note": "Vital signs measurement context ('148/92 mmHg').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-026",
+      "category": "ambiguous_clinical",
+      "abbreviation": "BP",
+      "sentence": "Dermatology OPD: Mild comedonal acne vulgaris; apply 2.5% BP gel thinly over affected areas at night.",
+      "candidates": [
+        "Benzoyl Peroxide",
+        "Blood Pressure",
+        "Bipolar"
+      ],
+      "expected_expansion": "Benzoyl Peroxide",
+      "annotation_note": "Topical acne therapy context ('2.5% BP gel over affected areas').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-027",
+      "category": "ambiguous_clinical",
+      "abbreviation": "PR",
+      "sentence": "Triage vitals: Temp 99.4 F, PR 104/min regular, RR 20/min, SpO2 98% on room air.",
+      "candidates": [
+        "Pulse Rate",
+        "Per Rectum",
+        "Partial Remission"
+      ],
+      "expected_expansion": "Pulse Rate",
+      "annotation_note": "Vital signs context ('PR 104/min regular').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-028",
+      "category": "ambiguous_clinical",
+      "abbreviation": "PR",
+      "sentence": "Surgical OPD for bleeding piles: On PR examination, internal hemorrhoids at 3 and 7 o'clock positions.",
+      "candidates": [
+        "Per Rectum",
+        "Pulse Rate",
+        "Partial Remission"
+      ],
+      "expected_expansion": "Per Rectum",
+      "annotation_note": "Proctology physical exam context ('PR examination, internal hemorrhoids').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-029",
+      "category": "ambiguous_clinical",
+      "abbreviation": "PC",
+      "sentence": "CBC report: Hemoglobin 11.8 g/dL, TLC 7400/mm3, PC 2.4 lakh/mm3.",
+      "candidates": [
+        "Platelet Count",
+        "After Meals",
+        "Presenting Complaint"
+      ],
+      "expected_expansion": "Platelet Count",
+      "annotation_note": "Indian CBC lab report shorthand ('PC 2.4 lakh/mm3').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-030",
+      "category": "ambiguous_clinical",
+      "abbreviation": "PC",
+      "sentence": "Admission clerking: PC of productive cough and evening rise of temperature for 3 weeks.",
+      "candidates": [
+        "Presenting Complaint",
+        "Platelet Count",
+        "After Meals"
+      ],
+      "expected_expansion": "Presenting Complaint",
+      "annotation_note": "Clinical history clerking context ('PC of productive cough').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-031",
+      "category": "ambiguous_clinical",
+      "abbreviation": "RA",
+      "sentence": "Rheumatology clinic: Morning stiffness >1 hour in MCP joints; anti-CCP positive confirming RA.",
+      "candidates": [
+        "Rheumatoid Arthritis",
+        "Room Air",
+        "Right Atrium"
+      ],
+      "expected_expansion": "Rheumatoid Arthritis",
+      "annotation_note": "Autoimmune joint disease context ('MCP joints; anti-CCP positive').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-032",
+      "category": "ambiguous_clinical",
+      "abbreviation": "RA",
+      "sentence": "Pulmonary ward round: Patient weaned off nasal cannula; maintaining SpO2 97% on RA.",
+      "candidates": [
+        "Room Air",
+        "Rheumatoid Arthritis",
+        "Right Atrium"
+      ],
+      "expected_expansion": "Room Air",
+      "annotation_note": "Oxygenation status context ('weaned off nasal cannula; SpO2 97% on RA').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-033",
+      "category": "ambiguous_clinical",
+      "abbreviation": "RA",
+      "sentence": "2D Echocardiography: Dilated RA and RV with moderate tricuspid regurgitation and PASP 48 mmHg.",
+      "candidates": [
+        "Right Atrium",
+        "Rheumatoid Arthritis",
+        "Room Air"
+      ],
+      "expected_expansion": "Right Atrium",
+      "annotation_note": "Cardiac chamber echocardiogram context ('Dilated RA and RV').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-034",
+      "category": "ambiguous_clinical",
+      "abbreviation": "PE",
+      "sentence": "Emergency CTPA confirmed acute bilateral PE; anticoagulation initiated with LMWH.",
+      "candidates": [
+        "Pulmonary Embolism",
+        "Pleural Effusion",
+        "Physical Examination"
+      ],
+      "expected_expansion": "Pulmonary Embolism",
+      "annotation_note": "CT pulmonary angiography context ('CTPA confirmed acute bilateral PE').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-035",
+      "category": "ambiguous_clinical",
+      "abbreviation": "PE",
+      "sentence": "Respiratory note: Stony dull percussion note over left base; CXR shows moderate left PE.",
+      "candidates": [
+        "Pleural Effusion",
+        "Pulmonary Embolism",
+        "Pre-eclampsia"
+      ],
+      "expected_expansion": "Pleural Effusion",
+      "annotation_note": "Chest radiography/percussion context ('Stony dull... CXR shows moderate left PE').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-036",
+      "category": "ambiguous_clinical",
+      "abbreviation": "TB",
+      "sentence": "Pulmonary medicine: Sputum CBNAAT detected rifampicin-sensitive pulmonary TB; registered under NTEP.",
+      "candidates": [
+        "Tuberculosis",
+        "Total Bilirubin",
+        "Tuberculin"
+      ],
+      "expected_expansion": "Tuberculosis",
+      "annotation_note": "Indian National TB Elimination Programme (NTEP) sputum diagnosis context.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-037",
+      "category": "ambiguous_clinical",
+      "abbreviation": "TB",
+      "sentence": "LFT panel: SGOT 110 U/L, SGPT 142 U/L, ALP 180 U/L, TB 3.2 mg/dL with direct 2.4 mg/dL.",
+      "candidates": [
+        "Total Bilirubin",
+        "Tuberculosis",
+        "Tuberculin"
+      ],
+      "expected_expansion": "Total Bilirubin",
+      "annotation_note": "Liver function test context ('TB 3.2 mg/dL with direct 2.4 mg/dL').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-038",
+      "category": "ambiguous_clinical",
+      "abbreviation": "SLE",
+      "sentence": "Immunology clinic: Malar rash, oral ulcers, ANA and dsDNA positive consistent with SLE flare.",
+      "candidates": [
+        "Systemic Lupus Erythematosus",
+        "Slit Lamp Examination",
+        "Shortness of Breath"
+      ],
+      "expected_expansion": "Systemic Lupus Erythematosus",
+      "annotation_note": "Autoimmune rheumatology context ('Malar rash, ANA and dsDNA positive').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-039",
+      "category": "ambiguous_clinical",
+      "abbreviation": "SLE",
+      "sentence": "Cornea clinic: On SLE, anterior chamber shows 2+ cells and keratic precipitates.",
+      "candidates": [
+        "Slit Lamp Examination",
+        "Systemic Lupus Erythematosus",
+        "Subcutaneous"
+      ],
+      "expected_expansion": "Slit Lamp Examination",
+      "annotation_note": "Ophthalmology anterior segment exam context ('anterior chamber shows 2+ cells').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-040",
+      "category": "ambiguous_clinical",
+      "abbreviation": "PA",
+      "sentence": "Radiology request: Chest X-ray PA view to rule out cardiomegaly and pulmonary Kochs.",
+      "candidates": [
+        "Posteroanterior",
+        "Pulmonary Artery",
+        "Pernicious Anemia"
+      ],
+      "expected_expansion": "Posteroanterior",
+      "annotation_note": "Chest radiograph projection context ('Chest X-ray PA view').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-041",
+      "category": "ambiguous_clinical",
+      "abbreviation": "PA",
+      "sentence": "Cardiology catheterization: Mean PA pressure measured at 34 mmHg with normal wedge pressure.",
+      "candidates": [
+        "Pulmonary Artery",
+        "Posteroanterior",
+        "Pernicious Anemia"
+      ],
+      "expected_expansion": "Pulmonary Artery",
+      "annotation_note": "Hemodynamic catheterization context ('Mean PA pressure 34 mmHg').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-042",
+      "category": "ambiguous_clinical",
+      "abbreviation": "ASD",
+      "sentence": "Pediatric cardiology: Ostium secundum ASD measuring 11 mm with left-to-right shunt on echo.",
+      "candidates": [
+        "Atrial Septal Defect",
+        "Autism Spectrum Disorder",
+        "Acute Stress Disorder"
+      ],
+      "expected_expansion": "Atrial Septal Defect",
+      "annotation_note": "Congenital heart disease echocardiogram context ('Ostium secundum ASD').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-043",
+      "category": "ambiguous_clinical",
+      "abbreviation": "ASD",
+      "sentence": "Child development clinic: 4-year-old evaluated for speech delay and poor eye contact; features of ASD.",
+      "candidates": [
+        "Autism Spectrum Disorder",
+        "Atrial Septal Defect",
+        "Atrioventricular Block"
+      ],
+      "expected_expansion": "Autism Spectrum Disorder",
+      "annotation_note": "Developmental pediatrics context ('speech delay and poor eye contact').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-044",
+      "category": "ambiguous_clinical",
+      "abbreviation": "DM",
+      "sentence": "Endocrine clinic: Long-standing DM complicated by peripheral neuropathy and microalbuminuria.",
+      "candidates": [
+        "Diabetes Mellitus",
+        "Diastolic Murmur",
+        "Dermatomyositis"
+      ],
+      "expected_expansion": "Diabetes Mellitus",
+      "annotation_note": "Endocrinology complication context ('peripheral neuropathy and microalbuminuria').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-045",
+      "category": "ambiguous_clinical",
+      "abbreviation": "DM",
+      "sentence": "Precordial auscultation: Loud S1 and mid-diastolic rumbling DM best heard at apex with bell.",
+      "candidates": [
+        "Diastolic Murmur",
+        "Diabetes Mellitus",
+        "Dermatomyositis"
+      ],
+      "expected_expansion": "Diastolic Murmur",
+      "annotation_note": "Cardiac auscultation context ('mid-diastolic rumbling DM at apex').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-046",
+      "category": "ambiguous_clinical",
+      "abbreviation": "MI",
+      "sentence": "CCU admission: Anterior wall ST-elevation MI thrombolysed with tenecteplase within 90 minutes.",
+      "candidates": [
+        "Myocardial Infarction",
+        "Mitral Insufficiency",
+        "Mental Illness"
+      ],
+      "expected_expansion": "Myocardial Infarction",
+      "annotation_note": "Acute coronary care context ('Anterior wall ST-elevation MI').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-047",
+      "category": "ambiguous_clinical",
+      "abbreviation": "HR",
+      "sentence": "ICU monitor chart: HR 118/min sinus tachycardia, BP 100/66 mmHg on noradrenaline.",
+      "candidates": [
+        "Heart Rate",
+        "Hour",
+        "Hazard Ratio"
+      ],
+      "expected_expansion": "Heart Rate",
+      "annotation_note": "ICU hemodynamic monitoring context ('HR 118/min sinus tachycardia').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-048",
+      "category": "ambiguous_clinical",
+      "abbreviation": "CRF",
+      "sentence": "Nephrology ward: Patient with CRF on maintenance hemodialysis twice weekly via left AV fistula.",
+      "candidates": [
+        "Chronic Renal Failure",
+        "Case Report Form",
+        "Corticotropin Releasing Factor"
+      ],
+      "expected_expansion": "Chronic Renal Failure",
+      "annotation_note": "Nephrology dialysis context ('maintenance hemodialysis via AV fistula').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-049",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "c/o",
+      "sentence": "45M c/o retrosternal chest discomfort and diaphoresis since 2 hours.",
+      "candidates": [
+        "Complaining Of",
+        "Care Of",
+        "Continue On"
+      ],
+      "expected_expansion": "Complaining Of",
+      "annotation_note": "Standard Indian OPD/IPD clerking shorthand for presenting symptoms.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-050",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "h/o",
+      "sentence": "58F with h/o hypertension and ischemic stroke 3 years ago, now on aspirin.",
+      "candidates": [
+        "History Of",
+        "House Officer",
+        "Hospital Onset"
+      ],
+      "expected_expansion": "History Of",
+      "annotation_note": "Standard medical history shorthand in Indian discharge summaries.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-051",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "k/c/o",
+      "sentence": "62M k/c/o COPD on inhaled tiotropium presented with acute infective exacerbation.",
+      "candidates": [
+        "Known Case Of",
+        "Keep Care Of",
+        "Key Cause Of"
+      ],
+      "expected_expansion": "Known Case Of",
+      "annotation_note": "Ubiquitous Indian clinical shorthand for established chronic diagnosis.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-052",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "o/e",
+      "sentence": "o/e: Patient conscious, oriented; pallor present, no icterus, cyanosis, or pedal edema.",
+      "candidates": [
+        "On Examination",
+        "Ocular Exam",
+        "Oral Intake"
+      ],
+      "expected_expansion": "On Examination",
+      "annotation_note": "Standard physical examination section header in Indian clinical notes.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-053",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "r/v",
+      "sentence": "Discharged in stable condition; r/v in medicine OPD after 2 weeks with fasting sugar report.",
+      "candidates": [
+        "Review",
+        "Right Ventricle",
+        "Residual Volume"
+      ],
+      "expected_expansion": "Review",
+      "annotation_note": "Standard Indian discharge follow-up shorthand ('r/v in OPD after 2 weeks').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-054",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "f/u",
+      "sentence": "Post-op sutures intact; advised f/u in surgical clinic on Friday for suture removal.",
+      "candidates": [
+        "Follow Up",
+        "Fluid Output",
+        "Fluorouracil"
+      ],
+      "expected_expansion": "Follow Up",
+      "annotation_note": "Outpatient clinic return shorthand ('advised f/u in surgical clinic').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-055",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "SOB",
+      "sentence": "Patient c/o progressive SOB on exertion NYHA class III and orthopnea x 1 week.",
+      "candidates": [
+        "Shortness of Breath",
+        "Serum Osmolality",
+        "Stool Occult Blood"
+      ],
+      "expected_expansion": "Shortness of Breath",
+      "annotation_note": "Respiratory/cardiac symptom shorthand (ICD-10 R06.0).",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-056",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "DM2",
+      "sentence": "Discharge diagnosis: Uncontrolled DM2 with diabetic foot ulcer, started on insulin.",
+      "candidates": [
+        "Type 2 Diabetes Mellitus",
+        "Diastolic Murmur Type 2",
+        "Dermatomyositis"
+      ],
+      "expected_expansion": "Type 2 Diabetes Mellitus",
+      "annotation_note": "Endocrine diagnosis shorthand (ICD-10 E11).",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-057",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "HTN",
+      "sentence": "k/c/o essential HTN for 10 years, compliant with Telmisartan 40 mg OD.",
+      "candidates": [
+        "Hypertension",
+        "Hypertensive Nephropathy",
+        "Hypotension"
+      ],
+      "expected_expansion": "Hypertension",
+      "annotation_note": "Cardiovascular diagnosis shorthand (ICD-10 I10).",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-058",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "IHD",
+      "sentence": "k/c/o IHD post-angioplasty; continue dual antiplatelet therapy and high-intensity statin.",
+      "candidates": [
+        "Ischemic Heart Disease",
+        "Idiopathic Heart Disease",
+        "Interstitial Heart Disease"
+      ],
+      "expected_expansion": "Ischemic Heart Disease",
+      "annotation_note": "Cardiology diagnosis shorthand widely used across Indian hospitals (ICD-10 I25).",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-059",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "ACS",
+      "sentence": "Admitted via emergency with unstable angina / ACS; troponin I borderline elevated.",
+      "candidates": [
+        "Acute Coronary Syndrome",
+        "Acute Chest Syndrome",
+        "Anticholinergic Syndrome"
+      ],
+      "expected_expansion": "Acute Coronary Syndrome",
+      "annotation_note": "Emergency cardiology shorthand (ICD-10 I24).",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-060",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "COPD",
+      "sentence": "Smoker with 30 pack-years diagnosed with COPD; advised smoking cessation and vaccination.",
+      "candidates": [
+        "Chronic Obstructive Pulmonary Disease",
+        "Community Outpatient Department",
+        "Cardiopulmonary Disease"
+      ],
+      "expected_expansion": "Chronic Obstructive Pulmonary Disease",
+      "annotation_note": "Pulmonology diagnosis shorthand (ICD-10 J44).",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-061",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "CKD",
+      "sentence": "Stage 4 CKD secondary to diabetic nephropathy; avoid NSAIDs and nephrotoxic drugs.",
+      "candidates": [
+        "Chronic Kidney Disease",
+        "Creatine Kinase Deficiency",
+        "Congenital Kidney Defect"
+      ],
+      "expected_expansion": "Chronic Kidney Disease",
+      "annotation_note": "Nephrology diagnosis shorthand (ICD-10 N18).",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-062",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "CLD",
+      "sentence": "Ethanol-related CLD with portal hypertension and moderate ascites; advised salt restriction.",
+      "candidates": [
+        "Chronic Liver Disease",
+        "Chronic Lung Disease",
+        "Congenital Liver Defect"
+      ],
+      "expected_expansion": "Chronic Liver Disease",
+      "annotation_note": "Gastroenterology/hepatology shorthand standard in Indian wards (ICD-10 K74).",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-063",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "CVA",
+      "sentence": "Acute ischemic CVA involving left MCA territory with right hemiparesis.",
+      "candidates": [
+        "Cerebrovascular Accident",
+        "Costovertebral Angle",
+        "Central Venous Access"
+      ],
+      "expected_expansion": "Cerebrovascular Accident",
+      "annotation_note": "Neurology stroke shorthand (ICD-10 I63/I64).",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-064",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "CCF",
+      "sentence": "Elderly male admitted with decompensated CCF, bilateral basal crepitations, and raised JVP.",
+      "candidates": [
+        "Congestive Cardiac Failure",
+        "Chronic Cardiac Fibrosis",
+        "Coronary Collateral Flow"
+      ],
+      "expected_expansion": "Congestive Cardiac Failure",
+      "annotation_note": "Indian cardiology shorthand for heart failure (ICD-10 I50).",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-065",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "DVT",
+      "sentence": "Unilateral calf swelling post-immobilization; venous Doppler confirmed left popliteal DVT.",
+      "candidates": [
+        "Deep Vein Thrombosis",
+        "Diastolic Ventricular Time",
+        "Distal Venous Tear"
+      ],
+      "expected_expansion": "Deep Vein Thrombosis",
+      "annotation_note": "Vascular thrombosis shorthand (ICD-10 I80.2).",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-066",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "ATT",
+      "sentence": "Started on weight-band fixed-dose combination ATT (HRZE) for sputum-positive tuberculosis.",
+      "candidates": [
+        "Anti-Tubercular Therapy",
+        "Antithrombin Test",
+        "Acute Trauma Team"
+      ],
+      "expected_expansion": "Anti-Tubercular Therapy",
+      "annotation_note": "Indian NTEP / RNTCP tuberculosis treatment shorthand.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-067",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "ORS",
+      "sentence": "Pediatric diarrhea without severe dehydration: Advise WHO low-osmolarity ORS after each loose stool.",
+      "candidates": [
+        "Oral Rehydration Solution",
+        "Operating Room Suite",
+        "Orthopedic Rehab Service"
+      ],
+      "expected_expansion": "Oral Rehydration Solution",
+      "annotation_note": "WHO / MoHFW IMNCI diarrheal management shorthand.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-068",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "AGE",
+      "sentence": "Child admitted with AGE, 6 episodes of watery stools and vomiting; managed with IV fluids and zinc.",
+      "candidates": [
+        "Acute Gastroenteritis",
+        "Arterial Gas Embolism",
+        "Advanced Glycation Endproduct"
+      ],
+      "expected_expansion": "Acute Gastroenteritis",
+      "annotation_note": "Common Indian pediatric/medicine admission shorthand (ICD-10 A09).",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-069",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "LRTI",
+      "sentence": "Febrile cough with crepitations and leukocytosis treated as bacterial LRTI.",
+      "candidates": [
+        "Lower Respiratory Tract Infection",
+        "Liver Renal Thyroid Index",
+        "Left Radial Tendon Injury"
+      ],
+      "expected_expansion": "Lower Respiratory Tract Infection",
+      "annotation_note": "ICMR antimicrobial stewardship respiratory diagnosis shorthand.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-070",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "URTI",
+      "sentence": "Afebrile coryza and sore throat diagnosed as viral URTI; symptomatic saline drops advised.",
+      "candidates": [
+        "Upper Respiratory Tract Infection",
+        "Urinary Tract Infection",
+        "Ureteric Reflux Index"
+      ],
+      "expected_expansion": "Upper Respiratory Tract Infection",
+      "annotation_note": "Outpatient respiratory shorthand (ICD-10 J06.9).",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-071",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "UTI",
+      "sentence": "Dysuria and suprapubic tenderness with pyuria on urine routine; empirical oral antibiotic for UTI.",
+      "candidates": [
+        "Urinary Tract Infection",
+        "Upper Tract Inflammation",
+        "Uterine Tone Index"
+      ],
+      "expected_expansion": "Urinary Tract Infection",
+      "annotation_note": "Standard urology/medicine diagnosis shorthand (ICD-10 N39.0).",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-072",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "GERD",
+      "sentence": "Postprandial heartburn and acid regurgitation improved with lifestyle modification for GERD.",
+      "candidates": [
+        "Gastroesophageal Reflux Disease",
+        "Generalized Renal Disease",
+        "Gastric Erosion Disorder"
+      ],
+      "expected_expansion": "Gastroesophageal Reflux Disease",
+      "annotation_note": "Gastroenterology diagnosis shorthand (ICD-10 K21).",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-073",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "BPH",
+      "sentence": "68M with nocturia and poor urinary stream; USG shows 48 g prostate consistent with BPH.",
+      "candidates": [
+        "Benign Prostatic Hyperplasia",
+        "Bilateral Pulmonary Hemorrhage",
+        "Brachial Plexus Hypoplasia"
+      ],
+      "expected_expansion": "Benign Prostatic Hyperplasia",
+      "annotation_note": "Urology diagnosis shorthand (ICD-10 N40).",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-074",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "LSCS",
+      "sentence": "Obstetric summary: Emergency LSCS performed for fetal distress; healthy male baby delivered.",
+      "candidates": [
+        "Lower Segment Cesarean Section",
+        "Left Sided Chest Surgery",
+        "Lumbar Spine Canal Stenosis"
+      ],
+      "expected_expansion": "Lower Segment Cesarean Section",
+      "annotation_note": "Standard Indian OBG surgical shorthand (MoHFW maternity records).",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-075",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "ANC",
+      "sentence": "Primigravida at 28 weeks attending regular ANC clinic; tetanus toxoid and IFA tablets issued.",
+      "candidates": [
+        "Antenatal Care",
+        "Absolute Neutrophil Count",
+        "Acute Necrotizing Colitis"
+      ],
+      "expected_expansion": "Antenatal Care",
+      "annotation_note": "Obstetric clinic context ('28 weeks... tetanus toxoid and IFA') per MoHFW.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-076",
+      "category": "ambiguous_clinical",
+      "abbreviation": "ANC",
+      "sentence": "Oncology ward CBC: TLC 1200/mm3 with ANC 420/mm3; neutropenic precautions initiated.",
+      "candidates": [
+        "Absolute Neutrophil Count",
+        "Antenatal Care",
+        "Acute Neuropathy Care"
+      ],
+      "expected_expansion": "Absolute Neutrophil Count",
+      "annotation_note": "Hematology/oncology febrile neutropenia context ('TLC 1200 with ANC 420').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-077",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "NBM",
+      "sentence": "Pre-operative order: Keep patient NBM from midnight prior to morning cholecystectomy.",
+      "candidates": [
+        "Nil By Mouth",
+        "Normal Bowel Movement",
+        "Newborn Medicine"
+      ],
+      "expected_expansion": "Nil By Mouth",
+      "annotation_note": "Standard Indian surgical pre-op fasting shorthand (equivalent to NPO).",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-078",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "B/L",
+      "sentence": "Respiratory exam: B/L air entry equal, no wheeze or crepitations.",
+      "candidates": [
+        "Bilateral",
+        "Basal",
+        "Blood Level"
+      ],
+      "expected_expansion": "Bilateral",
+      "annotation_note": "Standard Indian physical exam shorthand ('B/L air entry equal').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-079",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "S/P",
+      "sentence": "Patient S/P appendicectomy day 3; tolerating soft diet and passing flatus.",
+      "candidates": [
+        "Status Post",
+        "Systolic Pressure",
+        "Suprapubic"
+      ],
+      "expected_expansion": "Status Post",
+      "annotation_note": "Post-procedure surgical ward shorthand ('S/P appendicectomy day 3').",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-080",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "NAD",
+      "sentence": "Systemic examination: CVS S1 S2 normal, CNS intact, per abdomen soft, NAD.",
+      "candidates": [
+        "No Abnormality Detected",
+        "Nicotinamide Adenine Dinucleotide",
+        "No Acute Distress"
+      ],
+      "expected_expansion": "No Abnormality Detected",
+      "annotation_note": "Ubiquitous Indian clinical examination shorthand meaning normal findings.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-081",
+      "category": "laboratory_radiology",
+      "abbreviation": "WNL",
+      "sentence": "Pre-employment health check: ECG, chest X-ray, and routine blood counts are WNL.",
+      "candidates": [
+        "Within Normal Limits",
+        "With No Limits",
+        "Whole Nerve Latency"
+      ],
+      "expected_expansion": "Within Normal Limits",
+      "annotation_note": "Standard clinical reporting shorthand for normal test results.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-082",
+      "category": "laboratory_radiology",
+      "abbreviation": "RBS",
+      "sentence": "Casualty screening: Glucometer RBS is 286 mg/dL; urine ketones negative.",
+      "candidates": [
+        "Random Blood Sugar",
+        "Red Blood Sediment",
+        "Renal Biopsy Score"
+      ],
+      "expected_expansion": "Random Blood Sugar",
+      "annotation_note": "Indian emergency/OPD capillary glucose shorthand (ICMR diabetes guidelines).",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-083",
+      "category": "laboratory_radiology",
+      "abbreviation": "FBS",
+      "sentence": "Diabetes clinic lab slip: Repeat FBS and PPBS after 1 month of metformin titration.",
+      "candidates": [
+        "Fasting Blood Sugar",
+        "Fetal Blood Sampling",
+        "Foreign Body Sensation"
+      ],
+      "expected_expansion": "Fasting Blood Sugar",
+      "annotation_note": "Indian glycemic monitoring pair ('FBS and PPBS') per ICMR diabetes guidelines.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-084",
+      "category": "laboratory_radiology",
+      "abbreviation": "PPBS",
+      "sentence": "Patient advised to give venous blood sample 2 hours after breakfast for PPBS.",
+      "candidates": [
+        "Postprandial Blood Sugar",
+        "Peripheral Pulse Bilateral Score",
+        "Postpartum Bleeding Scale"
+      ],
+      "expected_expansion": "Postprandial Blood Sugar",
+      "annotation_note": "2-hour post-meal blood glucose shorthand standard in India.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-085",
+      "category": "laboratory_radiology",
+      "abbreviation": "HbA1c",
+      "sentence": "Glycemic control suboptimal with HbA1c of 8.6%; reinforced diet and adherence.",
+      "candidates": [
+        "Glycated Hemoglobin",
+        "Hemoglobin Type A1",
+        "Hepatic Albumin Index"
+      ],
+      "expected_expansion": "Glycated Hemoglobin",
+      "annotation_note": "Standard 3-month glycemic control biomarker (ICMR/ADA).",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-086",
+      "category": "laboratory_radiology",
+      "abbreviation": "LFT",
+      "sentence": "Monitor LFT at 2 weeks after initiating anti-tubercular therapy to detect hepatotoxicity.",
+      "candidates": [
+        "Liver Function Test",
+        "Lung Function Test",
+        "Left Femoral Tendon"
+      ],
+      "expected_expansion": "Liver Function Test",
+      "annotation_note": "Hepatic biochemical panel shorthand standard in Indian medicine.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-087",
+      "category": "laboratory_radiology",
+      "abbreviation": "KFT",
+      "sentence": "Pre-contrast check: Order serum KFT including urea and creatinine before CECT abdomen.",
+      "candidates": [
+        "Kidney Function Test",
+        "Knee Flexion Test",
+        "Potassium Ferric Test"
+      ],
+      "expected_expansion": "Kidney Function Test",
+      "annotation_note": "Indian laboratory shorthand for renal biochemical panel (urea/creatinine/electrolytes).",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-088",
+      "category": "laboratory_radiology",
+      "abbreviation": "CBC",
+      "sentence": "Dengue suspect day 3: Daily CBC ordered to track hematocrit and platelet count.",
+      "candidates": [
+        "Complete Blood Count",
+        "Calcium Binding Complex",
+        "Common Bile Canal"
+      ],
+      "expected_expansion": "Complete Blood Count",
+      "annotation_note": "MoHFW National Vector Borne Disease Control Programme dengue monitoring shorthand.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-089",
+      "category": "laboratory_radiology",
+      "abbreviation": "USG",
+      "sentence": "Right hypochondrial pain: USG whole abdomen showed multiple gallstones without CBD dilatation.",
+      "candidates": [
+        "Ultrasonography",
+        "Urine Specific Gravity",
+        "Upper Segment Gastrectomy"
+      ],
+      "expected_expansion": "Ultrasonography",
+      "annotation_note": "Standard Indian radiology shorthand for ultrasound imaging.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-090",
+      "category": "laboratory_radiology",
+      "abbreviation": "NCCT",
+      "sentence": "Flank pain radiating to groin: NCCT KUB revealed a 6 mm right vesicoureteric junction calculus.",
+      "candidates": [
+        "Non-Contrast Computed Tomography",
+        "Nerve Conduction CT",
+        "Nasal Cannula CT"
+      ],
+      "expected_expansion": "Non-Contrast Computed Tomography",
+      "annotation_note": "Standard Indian radiology shorthand for non-contrast CT scan.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-091",
+      "category": "laboratory_radiology",
+      "abbreviation": "CECT",
+      "sentence": "Acute pancreatitis day 5: CECT abdomen ordered to assess pancreatic necrosis.",
+      "candidates": [
+        "Contrast-Enhanced Computed Tomography",
+        "Cardiac Echo CT",
+        "Central Endothelial Cell Test"
+      ],
+      "expected_expansion": "Contrast-Enhanced Computed Tomography",
+      "annotation_note": "Standard Indian radiology shorthand for contrast-enhanced CT scan.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-092",
+      "category": "laboratory_radiology",
+      "abbreviation": "ECG",
+      "sentence": "Palpitations in OPD: 12-lead ECG shows sinus rhythm at 84/min with no ST-T changes.",
+      "candidates": [
+        "Electrocardiogram",
+        "Echocardiogram",
+        "Endoscopic Gastroscopy"
+      ],
+      "expected_expansion": "Electrocardiogram",
+      "annotation_note": "Cardiac electrical tracing shorthand (WHO/ICD).",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-093",
+      "category": "laboratory_radiology",
+      "abbreviation": "ECHO",
+      "sentence": "Pre-op cardiac fitness: Transthoracic ECHO shows LVEF 60% and no regional wall motion abnormality.",
+      "candidates": [
+        "Echocardiogram",
+        "Electrocardiogram",
+        "Endoscopic Cholangiogram"
+      ],
+      "expected_expansion": "Echocardiogram",
+      "annotation_note": "Cardiac ultrasound shorthand.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-094",
+      "category": "pharmacology_specialty",
+      "abbreviation": "PTCA",
+      "sentence": "Discharge summary: Primary PTCA with drug-eluting stent to LAD done; TIMI III flow achieved.",
+      "candidates": [
+        "Percutaneous Transluminal Coronary Angioplasty",
+        "Prothrombin Time Clotting Assay",
+        "Post-Traumatic Chest Aspiration"
+      ],
+      "expected_expansion": "Percutaneous Transluminal Coronary Angioplasty",
+      "annotation_note": "Interventional cardiology procedure shorthand widely used in India.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-095",
+      "category": "pharmacology_specialty",
+      "abbreviation": "CABG",
+      "sentence": "Triple vessel coronary artery disease; cardiothoracic surgery advised elective CABG.",
+      "candidates": [
+        "Coronary Artery Bypass Grafting",
+        "Cardiac Aortic Balloon Guide",
+        "Chronic Atrial Bypass"
+      ],
+      "expected_expansion": "Coronary Artery Bypass Grafting",
+      "annotation_note": "Cardiothoracic surgical revascularization shorthand.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-096",
+      "category": "pharmacology_specialty",
+      "abbreviation": "NSAID",
+      "sentence": "Avoid over-the-counter NSAID painkillers given history of peptic ulcer bleed and CKD.",
+      "candidates": [
+        "Non-Steroidal Anti-Inflammatory Drug",
+        "Neonatal Sepsis Antibiotic Dose",
+        "Neurological Sensory Aid"
+      ],
+      "expected_expansion": "Non-Steroidal Anti-Inflammatory Drug",
+      "annotation_note": "WHO/RxNorm drug class abbreviation.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-097",
+      "category": "pharmacology_specialty",
+      "abbreviation": "PPI",
+      "sentence": "Co-prescribed oral PPI once daily before breakfast for gastroprotection while on dual antiplatelets.",
+      "candidates": [
+        "Proton Pump Inhibitor",
+        "Postpartum Infection",
+        "Peripheral Pulse Index"
+      ],
+      "expected_expansion": "Proton Pump Inhibitor",
+      "annotation_note": "Pharmacology drug class abbreviation (RxNorm).",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-098",
+      "category": "dosing_shorthand",
+      "abbreviation": "STAT",
+      "sentence": "Acute anaphylaxis in ward: Administer Inj. Adrenaline 0.5 mg IM anterolateral thigh STAT.",
+      "candidates": [
+        "Immediately",
+        "Twice Daily",
+        "At Bedtime"
+      ],
+      "expected_expansion": "Immediately",
+      "annotation_note": "Latin 'statim' emergency medication administration order.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-099",
+      "category": "dosing_shorthand",
+      "abbreviation": "IV",
+      "sentence": "Severe community-acquired pneumonia: Start Inj. Ceftriaxone 1 g IV every 12 hours after sensitivity test.",
+      "candidates": [
+        "Intravenous",
+        "Intravitreal",
+        "Four"
+      ],
+      "expected_expansion": "Intravenous",
+      "annotation_note": "Parenteral route of administration shorthand (RxNorm).",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    },
+    {
+      "id": "IND-100",
+      "category": "indian_discharge_shorthand",
+      "abbreviation": "OPD",
+      "sentence": "Patient stabilized and discharged; advised to report to Cardiology OPD on Monday morning.",
+      "candidates": [
+        "Outpatient Department",
+        "Obstructive Pulmonary Disease",
+        "Ophthalmic Drop"
+      ],
+      "expected_expansion": "Outpatient Department",
+      "annotation_note": "Standard Indian hospital ambulatory clinic shorthand.",
+      "source_type": "synthetic_authored_from_public_guidelines"
+    }
+  ]
+}
